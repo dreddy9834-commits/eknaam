@@ -1,0 +1,772 @@
+import { Link } from "wouter";
+import { motion } from "framer-motion";
+import { useSEO } from "@/lib/seo";
+import {
+  ArrowRight,
+  Briefcase,
+  BookOpen,
+  Users,
+  Star,
+  Key,
+  Building2,
+  Lightbulb,
+  Coins,
+  Heart,
+  Bird,
+  MessageCircle,
+  Search,
+  GraduationCap,
+  Trophy,
+  Phone,
+  Mail,
+  Check,
+} from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+};
+
+const stagger = {
+  visible: { transition: { staggerChildren: 0.1 } },
+};
+
+function SectionLabel({ children }: { children: string }) {
+  return (
+    <span className="inline-block text-xs uppercase tracking-[0.2em] font-semibold mb-3" style={{ color: "#8B9D83" }}>
+      {children}
+    </span>
+  );
+}
+
+function HeroSection() {
+  return (
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden" data-testid="section-hero">
+      <div className="absolute inset-0 z-0">
+        <img
+          src="/images/hero-family.png"
+          alt="Family learning together"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
+      </div>
+
+      <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32 md:py-40">
+        <motion.div
+          initial="hidden"
+          animate="visible"
+          variants={stagger}
+          className="max-w-2xl"
+        >
+          <motion.h1
+            variants={fadeUp}
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight mb-5"
+            style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
+          >
+            तुमच्या कुटुंबाचा आर्थिक भविष्य बदला
+          </motion.h1>
+          <motion.p
+            variants={fadeUp}
+            className="text-white/80 text-lg md:text-xl mb-8 leading-relaxed max-w-xl"
+          >
+            VPP आणि EKNAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण जे तुमच्या कुटुंबाला आर्थिक स्वातंत्र्य देईल.
+          </motion.p>
+          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+              <Button data-testid="button-hero-whatsapp" className="gap-2 text-base px-6" style={{ backgroundColor: "#25D366", borderColor: "#25D366" }}>
+                <SiWhatsapp className="w-5 h-5" />
+                WhatsApp वर संपर्क करा
+              </Button>
+            </a>
+            <a href="#mission">
+              <Button variant="outline" data-testid="button-hero-learn-more" className="gap-2 text-base px-6 text-white border-white/30 bg-white/10 backdrop-blur-sm">
+                अधिक जाणून घ्या
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+            </a>
+          </motion.div>
+          <motion.div variants={fadeUp} className="mt-8 flex items-center gap-2 text-white/60 text-sm">
+            <Users className="w-4 h-4" />
+            <span>500+ families transformed</span>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function MissionSection() {
+  const pillars = [
+    {
+      num: "01",
+      title: "Knowledge",
+      marathi: "पैसा हे ज्ञान आहे, नशीब नाही",
+      desc: "Financial literacy is the foundation of every successful financial journey.",
+      icon: BookOpen,
+    },
+    {
+      num: "02",
+      title: "Systems",
+      marathi: "Motivation fades, money skills stay",
+      desc: "We build practical systems and habits that create lasting financial independence.",
+      icon: Briefcase,
+    },
+    {
+      num: "03",
+      title: "Values",
+      marathi: "Ethics and values are the base of business",
+      desc: "Every financial decision is rooted in strong ethical values and family principles.",
+      icon: Heart,
+    },
+  ];
+
+  return (
+    <section id="mission" className="py-16 md:py-24" style={{ backgroundColor: "#FAF8F5" }} data-testid="section-mission">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center max-w-[800px] mx-auto mb-14"
+        >
+          <motion.div variants={fadeUp}>
+            <SectionLabel>आमचा उद्देश</SectionLabel>
+          </motion.div>
+          <motion.h2
+            variants={fadeUp}
+            className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4"
+            style={{ color: "#4A5F7F" }}
+          >
+            Beyond Motivation — Financial Conditioning
+          </motion.h2>
+          <motion.p variants={fadeUp} className="text-muted-foreground leading-relaxed">
+            We don't just inspire — we equip. Our programs build real financial skills, practical business knowledge, and value-based thinking that lasts a lifetime.
+          </motion.p>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="grid grid-cols-1 md:grid-cols-3 gap-6"
+        >
+          {pillars.map((p) => (
+            <motion.div key={p.num} variants={fadeUp}>
+              <Card className="h-full border-0 hover-elevate" style={{ backgroundColor: "#E8EDE6" }}>
+                <CardContent className="p-8">
+                  <span className="text-5xl font-bold block mb-4" style={{ color: "#8B9D83", opacity: 0.3 }}>
+                    {p.num}
+                  </span>
+                  <p.icon className="w-8 h-8 mb-4" style={{ color: "#8B9D83" }} />
+                  <h3 className="text-xl font-semibold mb-2" style={{ color: "#4A5F7F" }}>{p.title}</h3>
+                  <p className="text-sm font-medium mb-2" style={{ color: "#8B9D83" }}>{p.marathi}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{p.desc}</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function TargetAudienceSection() {
+  return (
+    <section className="py-16 md:py-24" data-testid="section-audience">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}>
+            <SectionLabel>कोणासाठी?</SectionLabel>
+          </motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
+            Two Programs, One Mission
+          </motion.h2>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="grid grid-cols-1 md:grid-cols-2 gap-6"
+        >
+          <motion.div variants={fadeUp}>
+            <Card className="h-full hover-elevate" style={{ borderColor: "#8B9D83", borderWidth: "2px" }}>
+              <CardContent className="p-8">
+                <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#E8EDE6" }}>
+                  <Briefcase className="w-6 h-6" style={{ color: "#8B9D83" }} />
+                </div>
+                <h3 className="text-xl font-semibold mb-1" style={{ color: "#4A5F7F" }}>VPP — Adults</h3>
+                <p className="text-sm text-muted-foreground mb-5">Ages 22-55 | Practical Business Training</p>
+                <ul className="space-y-3">
+                  {[
+                    "Working professionals seeking growth",
+                    "Housewives seeking income independence",
+                    "Business beginners & entrepreneurs",
+                    "Parents planning their family's future",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-sm">
+                      <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: "#8B9D83" }} />
+                      <span className="text-foreground">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/programs">
+                  <Button variant="ghost" data-testid="button-learn-vpp" className="mt-6 gap-2" style={{ color: "#8B9D83" }}>
+                    Learn More <ArrowRight className="w-4 h-4" />
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+          </motion.div>
+
+          <motion.div variants={fadeUp}>
+            <Card className="h-full hover-elevate" style={{ borderColor: "#D4896B", borderWidth: "2px" }}>
+              <CardContent className="p-8">
+                <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#F5E6DD" }}>
+                  <GraduationCap className="w-6 h-6" style={{ color: "#D4896B" }} />
+                </div>
+                <h3 className="text-xl font-semibold mb-1" style={{ color: "#4A5F7F" }}>EKNAM — Children</h3>
+                <p className="text-sm text-muted-foreground mb-5">Ages 8-16 | Interactive Money Education</p>
+                <ul className="space-y-3">
+                  {[
+                    "Early financial education & awareness",
+                    "Leadership & decision-making skills",
+                    "Confidence building through practice",
+                    "Practical money knowledge for life",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-sm">
+                      <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: "#D4896B" }} />
+                      <span className="text-foreground">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/programs">
+                  <Button variant="ghost" data-testid="button-learn-eknam" className="mt-6 gap-2" style={{ color: "#D4896B" }}>
+                    Learn More <ArrowRight className="w-4 h-4" />
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function ComparisonSection() {
+  const rows = [
+    { aspect: "Focus", vpp: "Income growth & business skills", eknam: "Money foundation & mindset", vppIcon: Briefcase, eknamIcon: BookOpen },
+    { aspect: "Age Group", vpp: "22-55 years", eknam: "8-16 years", vppIcon: Users, eknamIcon: GraduationCap },
+    { aspect: "Outcome", vpp: "Multiple income streams", eknam: "Financial confidence", vppIcon: Coins, eknamIcon: Star },
+    { aspect: "Method", vpp: "Practical business training", eknam: "Interactive learning", vppIcon: Building2, eknamIcon: Lightbulb },
+    { aspect: "Duration", vpp: "Monthly sessions", eknam: "Age-appropriate modules", vppIcon: Trophy, eknamIcon: BookOpen },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" style={{ backgroundColor: "#F5F1EB" }} data-testid="section-comparison">
+      <div className="max-w-[1000px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>VPP × EKNAM</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
+            Compare Our Programs
+          </motion.h2>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.1 }}
+          variants={stagger}
+        >
+          <div className="hidden md:block">
+            <div className="rounded-md overflow-hidden border border-border">
+              <div className="grid grid-cols-3 text-white text-sm font-semibold" style={{ backgroundColor: "#4A5F7F" }}>
+                <div className="p-4">Aspect</div>
+                <div className="p-4 border-l border-white/20">VPP (Adults)</div>
+                <div className="p-4 border-l border-white/20">EKNAM (Children)</div>
+              </div>
+              {rows.map((row, i) => (
+                <motion.div
+                  key={row.aspect}
+                  variants={fadeUp}
+                  className="grid grid-cols-3 text-sm"
+                  style={{ backgroundColor: i % 2 === 0 ? "#FFFFFF" : "#E8EDE6" }}
+                >
+                  <div className="p-4 font-medium text-foreground">{row.aspect}</div>
+                  <div className="p-4 border-l border-border flex items-center gap-2">
+                    <row.vppIcon className="w-4 h-4 shrink-0" style={{ color: "#8B9D83" }} />
+                    <span className="text-muted-foreground">{row.vpp}</span>
+                  </div>
+                  <div className="p-4 border-l border-border flex items-center gap-2">
+                    <row.eknamIcon className="w-4 h-4 shrink-0" style={{ color: "#D4896B" }} />
+                    <span className="text-muted-foreground">{row.eknam}</span>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+
+          <div className="md:hidden space-y-4">
+            {rows.map((row) => (
+              <motion.div key={row.aspect} variants={fadeUp}>
+                <Card className="border-0" style={{ backgroundColor: "#FFFFFF" }}>
+                  <CardContent className="p-5">
+                    <p className="text-xs font-semibold uppercase tracking-wider mb-3" style={{ color: "#4A5F7F" }}>{row.aspect}</p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <div>
+                        <p className="text-xs font-medium mb-1" style={{ color: "#8B9D83" }}>VPP</p>
+                        <p className="text-sm text-muted-foreground">{row.vpp}</p>
+                      </div>
+                      <div>
+                        <p className="text-xs font-medium mb-1" style={{ color: "#D4896B" }}>EKNAM</p>
+                        <p className="text-sm text-muted-foreground">{row.eknam}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="mt-12"
+        >
+          <motion.p variants={fadeUp} className="text-center text-sm text-muted-foreground mb-6">
+            तुम्हाला वाटतं तुम्ही खालीलपैकी एकात बसता?
+          </motion.p>
+          <motion.div variants={fadeUp} className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {[
+              { title: "VPP", sub: "I'm an adult seeking growth", icon: Briefcase, color: "#8B9D83", bgColor: "#E8EDE6" },
+              { title: "EKNAM", sub: "I want my child to learn", icon: GraduationCap, color: "#D4896B", bgColor: "#F5E6DD" },
+              { title: "Both", sub: "Family transformation", icon: Users, color: "#4A5F7F", bgColor: "#E5EAF0" },
+            ].map((opt) => (
+              <Link key={opt.title} href="/contact">
+                <Card className="h-full cursor-pointer hover-elevate" style={{ borderColor: opt.color, borderWidth: "2px" }}>
+                  <CardContent className="p-6 text-center">
+                    <div className="w-12 h-12 rounded-md flex items-center justify-center mx-auto mb-3" style={{ backgroundColor: opt.bgColor }}>
+                      <opt.icon className="w-6 h-6" style={{ color: opt.color }} />
+                    </div>
+                    <h4 className="font-semibold mb-1" style={{ color: opt.color }}>{opt.title}</h4>
+                    <p className="text-xs text-muted-foreground mb-3">{opt.sub}</p>
+                    <Button variant="ghost" className="text-xs gap-1" style={{ color: opt.color }} data-testid={`button-choose-${opt.title.toLowerCase()}`}>
+                      Get Started <ArrowRight className="w-3 h-3" />
+                    </Button>
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function ContactCTASection() {
+  return (
+    <section className="py-16 md:py-20" style={{ backgroundColor: "#8B9D83" }} data-testid="section-contact-cta">
+      <div className="max-w-[1200px] mx-auto px-5 text-center">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+        >
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
+            तयार आहात का तुमचा आर्थिक प्रवास सुरू करायला?
+          </motion.h2>
+          <motion.p variants={fadeUp} className="text-white/80 mb-8 max-w-xl mx-auto">
+            आमच्या टीमशी बोला आणि तुमच्या गरजेनुसार योग्य कार्यक्रम निवडा
+          </motion.p>
+          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+              <Button data-testid="button-cta-whatsapp" className="gap-2 px-6" style={{ backgroundColor: "#25D366", borderColor: "#25D366" }}>
+                <SiWhatsapp className="w-5 h-5" />
+                WhatsApp
+              </Button>
+            </a>
+            <a href="tel:+919999999999">
+              <Button variant="outline" data-testid="button-cta-call" className="gap-2 px-6 text-white border-white/30 bg-white/10 backdrop-blur-sm">
+                <Phone className="w-4 h-4" />
+                Call Now
+              </Button>
+            </a>
+            <a href="mailto:info@vppgroup.in">
+              <Button variant="outline" data-testid="button-cta-email" className="gap-2 px-6 text-white border-white/30 bg-white/10 backdrop-blur-sm">
+                <Mail className="w-4 h-4" />
+                Email
+              </Button>
+            </a>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function ProgramsPreviewSection() {
+  const vppPrograms = [
+    { title: "Monthly Group Sessions", desc: "Join interactive monthly sessions focused on practical business skills, income strategies, and financial planning.", icon: Users },
+    { title: "Individual Coaching", desc: "Personalized one-on-one mentorship tailored to your specific business goals and financial situation.", icon: Briefcase },
+    { title: "Business Foundation Workshop", desc: "Intensive workshops covering business fundamentals, marketing, and implementation strategies.", icon: Building2 },
+  ];
+  const eknamPrograms = [
+    { title: "Children's Money Bootcamp", desc: "Age-appropriate modules teaching saving, spending, and earning through interactive activities.", icon: BookOpen },
+    { title: "Leadership Development", desc: "Build confidence, decision-making skills, and entrepreneurial thinking from an early age.", icon: Star },
+    { title: "Practical Finance Workshop", desc: "Real-world scenarios and hands-on learning that makes money concepts fun and memorable.", icon: Lightbulb },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" data-testid="section-programs">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>कार्यक्रम</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
+            Programs & Services
+          </motion.h2>
+        </motion.div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.1 }}
+            variants={stagger}
+          >
+            <h3 className="text-lg font-semibold mb-5 flex items-center gap-2" style={{ color: "#8B9D83" }}>
+              <Briefcase className="w-5 h-5" /> VPP Programs
+            </h3>
+            <div className="space-y-4">
+              {vppPrograms.map((p) => (
+                <motion.div key={p.title} variants={fadeUp}>
+                  <Card className="hover-elevate">
+                    <CardContent className="p-6 flex items-start gap-4">
+                      <div className="w-10 h-10 rounded-md flex items-center justify-center shrink-0" style={{ backgroundColor: "#E8EDE6" }}>
+                        <p.icon className="w-5 h-5" style={{ color: "#8B9D83" }} />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-sm mb-1" style={{ color: "#4A5F7F" }}>{p.title}</h4>
+                        <p className="text-xs text-muted-foreground leading-relaxed">{p.desc}</p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.1 }}
+            variants={stagger}
+          >
+            <h3 className="text-lg font-semibold mb-5 flex items-center gap-2" style={{ color: "#D4896B" }}>
+              <GraduationCap className="w-5 h-5" /> EKNAM Programs
+            </h3>
+            <div className="space-y-4">
+              {eknamPrograms.map((p) => (
+                <motion.div key={p.title} variants={fadeUp}>
+                  <Card className="hover-elevate">
+                    <CardContent className="p-6 flex items-start gap-4">
+                      <div className="w-10 h-10 rounded-md flex items-center justify-center shrink-0" style={{ backgroundColor: "#F5E6DD" }}>
+                        <p.icon className="w-5 h-5" style={{ color: "#D4896B" }} />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-sm mb-1" style={{ color: "#4A5F7F" }}>{p.title}</h4>
+                        <p className="text-xs text-muted-foreground leading-relaxed">{p.desc}</p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+
+        <div className="text-center mt-10">
+          <Link href="/programs">
+            <Button variant="outline" data-testid="button-view-programs" className="gap-2">
+              View All Programs <ArrowRight className="w-4 h-4" />
+            </Button>
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function MentorSection() {
+  return (
+    <section className="py-16 md:py-24" style={{ backgroundColor: "#F5F1EB" }} data-testid="section-mentor">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <div className="grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={fadeUp}
+            className="md:col-span-2"
+          >
+            <div className="relative max-w-[320px] mx-auto">
+              <div className="absolute inset-0 rounded-md" style={{ backgroundColor: "#E8EDE6", transform: "rotate(3deg)" }} />
+              <img
+                src="/images/mentor.png"
+                alt="Founder & Mentor"
+                className="relative rounded-md w-full object-cover shadow-md"
+                style={{ maxHeight: "420px" }}
+              />
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={stagger}
+            className="md:col-span-3"
+          >
+            <motion.div variants={fadeUp}>
+              <SectionLabel>आमचा मार्गदर्शक</SectionLabel>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl font-bold mb-2" style={{ color: "#4A5F7F" }}>
+              Meet Your Mentor
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-muted-foreground text-sm mb-6 leading-relaxed">
+              With over 15 years of experience in financial education and business mentorship, our founder has guided hundreds of families toward financial independence. His practical, values-based approach makes complex financial concepts accessible to everyone — from young children to working professionals.
+            </motion.p>
+
+            <motion.div variants={fadeUp} className="grid grid-cols-3 gap-4 mb-6">
+              {[
+                { num: "500+", label: "Families Guided" },
+                { num: "15+", label: "Years Experience" },
+                { num: "50+", label: "Workshops" },
+              ].map((stat) => (
+                <div key={stat.label} className="text-center p-3 rounded-md" style={{ backgroundColor: "#E8EDE6" }}>
+                  <span className="text-xl font-bold block" style={{ color: "#8B9D83" }}>{stat.num}</span>
+                  <span className="text-xs text-muted-foreground">{stat.label}</span>
+                </div>
+              ))}
+            </motion.div>
+
+            <motion.div variants={fadeUp}>
+              <Accordion type="single" collapsible>
+                <AccordionItem value="poem" className="border-b-0">
+                  <AccordionTrigger className="text-sm font-medium hover:no-underline" style={{ color: "#4A5F7F" }}>
+                    मनातून आलेले शब्द — Founder's Message
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <div className="p-4 rounded-md text-sm leading-relaxed" style={{ backgroundColor: "#E8EDE6", color: "#4A5F7F" }}>
+                      <p className="italic">
+                        "पैसा कमावणे हे कौशल्य आहे, पण ते टिकवणे हे ज्ञान आहे. आम्ही तुम्हाला दोन्ही शिकवतो — कारण तुमच्या कुटुंबाचे भविष्य तुमच्या हातात आहे."
+                      </p>
+                    </div>
+                  </AccordionContent>
+                </AccordionItem>
+              </Accordion>
+            </motion.div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ProcessSection() {
+  const steps = [
+    { num: "1", title: "Connect", desc: "WhatsApp/Call consultation to understand your goals", icon: MessageCircle },
+    { num: "2", title: "Assess", desc: "Identify the right program and discuss expectations", icon: Search },
+    { num: "3", title: "Start Learning", desc: "Join sessions and begin practical implementation", icon: GraduationCap },
+    { num: "4", title: "Transform", desc: "Achieve financial goals with ongoing support", icon: Trophy },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" data-testid="section-process">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>प्रक्रिया</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
+            How It Works
+          </motion.h2>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.1 }}
+          variants={stagger}
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+        >
+          {steps.map((step, i) => (
+            <motion.div key={step.num} variants={fadeUp} className="relative">
+              {i < steps.length - 1 && (
+                <div className="hidden lg:block absolute top-12 right-0 w-full h-px border-t-2 border-dashed" style={{ borderColor: "#8B9D83", opacity: 0.3, transform: "translateX(50%)" }} />
+              )}
+              <Card className="h-full text-center border-0">
+                <CardContent className="p-6">
+                  <span className="text-5xl font-bold block mb-3" style={{ color: "#8B9D83", opacity: 0.2 }}>
+                    {step.num}
+                  </span>
+                  <div className="w-12 h-12 rounded-md flex items-center justify-center mx-auto mb-4" style={{ backgroundColor: "#E5EAF0" }}>
+                    <step.icon className="w-6 h-6" style={{ color: "#4A5F7F" }} />
+                  </div>
+                  <h3 className="font-semibold mb-2" style={{ color: "#4A5F7F" }}>{step.title}</h3>
+                  <p className="text-xs text-muted-foreground">{step.desc}</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function TestimonialsSection() {
+  const testimonials = [
+    { quote: "पहिल्यांदाच मी माझ्या पैशांचा मालक झाले", english: "For the first time, I became the master of my money", icon: Key },
+    { quote: "माझं लहान व्यवसाय आता उभं आहे", english: "My small business is now standing on its own", icon: Building2 },
+    { quote: "माझं मुलं आता पैशांबद्दल विचार करतात", english: "My children now think about money wisely", icon: Lightbulb },
+    { quote: "I now have 3 income streams", english: "Multiple sources of stable income", icon: Coins },
+    { quote: "मला माझे मूल्य समजले", english: "I understood my true value and worth", icon: Heart },
+    { quote: "No more salary dependency fear", english: "Freedom from the fear of losing a job", icon: Bird },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" style={{ background: "linear-gradient(180deg, #FAF8F5, #E8EDE6)" }} data-testid="section-testimonials">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>अनुभव</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
+            तुमचा प्रवास कसा असेल?
+          </motion.h2>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.1 }}
+          variants={stagger}
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          {testimonials.map((t) => (
+            <motion.div key={t.quote} variants={fadeUp}>
+              <Card className="h-full hover-elevate border-0 bg-white dark:bg-card">
+                <CardContent className="p-6">
+                  <span className="text-4xl font-bold leading-none block mb-3" style={{ color: "#8B9D83", opacity: 0.25 }}>"</span>
+                  <div className="flex items-start gap-3">
+                    <div className="w-9 h-9 rounded-md flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: "#E8EDE6" }}>
+                      <t.icon className="w-4 h-4" style={{ color: "#8B9D83" }} />
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold mb-1" style={{ color: "#4A5F7F" }}>{t.quote}</p>
+                      <p className="text-xs text-muted-foreground">{t.english}</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function FinalCTASection() {
+  return (
+    <section className="py-16 md:py-24 relative overflow-hidden" style={{ backgroundColor: "#8B9D83" }} data-testid="section-final-cta">
+      <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "url(/images/pattern-bg.png)", backgroundSize: "200px" }} />
+      <div className="relative max-w-[800px] mx-auto px-5 text-center">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+        >
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
+            तुमचा आर्थिक प्रवास आजपासून सुरू करा
+          </motion.h2>
+          <motion.p variants={fadeUp} className="text-white/80 mb-2">
+            एक संपर्क तुमचं आयुष्य बदलू शकतो
+          </motion.p>
+          <motion.div variants={fadeUp} className="mt-8">
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+              <Button data-testid="button-final-cta" className="gap-2 text-base px-8" style={{ backgroundColor: "#25D366", borderColor: "#25D366" }}>
+                <SiWhatsapp className="w-5 h-5" />
+                आज संपर्क करा
+              </Button>
+            </a>
+          </motion.div>
+          <motion.p variants={fadeUp} className="text-white/50 text-xs mt-4">No spam. Only growth.</motion.p>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+export default function Home() {
+  useSEO({
+    title: "VPP Group | Financial Education for Families",
+    description: "Transform your family's financial future with VPP (adults) and EKNAM (children) programs. Practical financial education from foundation to freedom.",
+  });
+
+  return (
+    <div>
+      <HeroSection />
+      <MissionSection />
+      <TargetAudienceSection />
+      <ComparisonSection />
+      <ContactCTASection />
+      <ProgramsPreviewSection />
+      <MentorSection />
+      <ProcessSection />
+      <TestimonialsSection />
+      <FinalCTASection />
+    </div>
+  );
+}
