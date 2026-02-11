@@ -1,0 +1,1315 @@
+# 📘 **PRODUCT REQUIREMENTS DOCUMENT (PRD)**
+## **VPP Group Website (VPP × EKNAM) - Enhanced UI/UX Edition**
+
+---
+
+## 1. Product Overview
+
+### Product Name
+**VPP Group Official Website**
+
+### Purpose
+To create a **trust-driven, financially aspirational website** that attracts users through clear value messaging, differentiates between **VPP (adults)** and **EKNAM (children)** programs, and converts visitors into engaged leads through an intuitive, welcoming user experience.
+
+### Core Positioning
+> **"Financial education that transforms families — from foundation to freedom."**
+
+---
+
+## 2. Objectives
+
+### Primary Goals
+- Generate qualified leads via WhatsApp and phone
+- Clearly communicate financial-growth offerings
+- Create distinct but connected VPP and EKNAM experiences
+- Build trust through authentic storytelling and mentor authority
+- Deliver instant clarity and value within first 10 seconds
+
+### Success Metrics (KPIs)
+- WhatsApp/Call click-through rate: Target 8-12%
+- Contact form submissions: Target 50+ per month
+- Average session duration: Target 2+ minutes
+- Scroll depth to chart section: Target 70%+
+- Mobile conversion rate: Target 5-8%
+- Bounce rate: Target <45%
+
+---
+
+## 3. Target Audience
+
+### VPP (Adults)
+- **Primary:** Working professionals (25-45)
+- **Secondary:** Housewives, Business beginners, Parents
+- **Pain Points:** Limited income growth, salary dependency, lack of business knowledge
+- **Aspirations:** Financial independence, multiple income streams, wealth creation
+
+### EKNAM (Children & Parents)
+- **Primary:** Parents with children aged 8-16
+- **Secondary:** Educators, school partnerships
+- **Pain Points:** Lack of practical money education in schools
+- **Aspirations:** Confident, financially literate children, early leadership skills
+
+---
+
+## 4. Design Philosophy & Visual Strategy
+
+### Core Design Principles
+
+#### 1. **Warmth & Trust**
+- Light, airy backgrounds that feel welcoming
+- Natural photography showing real families and growth
+- Generous white space for breathing room
+- Soft shadows instead of hard edges
+
+#### 2. **Clarity Over Complexity**
+- Single clear message per section
+- Progressive disclosure of information
+- Visual hierarchy that guides the eye naturally
+- Scannable content structure
+
+#### 3. **Mobile-First Excellence**
+- Touch-friendly elements (minimum 44px tap targets)
+- Thumb-zone optimization for CTAs
+- Readable typography at all screen sizes
+- Fast, smooth scrolling experience
+
+#### 4. **Emotional Connection**
+- Authentic photography (real people, real situations)
+- Storytelling through visuals
+- Relatable scenarios and transformations
+- Human-centered design
+
+---
+
+## 5. Enhanced Color Palette
+
+### Primary Colors
+
+**Sage Green** `#8B9D83`
+- Primary brand color
+- Represents growth, prosperity, natural progress
+- Use for: Primary CTAs, section accents, icons
+
+**Warm Terracotta** `#D4896B`
+- Secondary accent
+- Represents warmth, action, transformation
+- Use for: Hover states, highlights, important numbers
+
+**Soft Navy** `#4A5F7F`
+- Text and authority color
+- Professional yet approachable
+- Use for: Headings, important text, trust elements
+
+### Background Colors
+
+**Cream White** `#FAF8F5`
+- Primary background
+- Warm, welcoming base
+
+**Soft Beige** `#F5F1EB`
+- Secondary background
+- Section alternation
+
+**Light Sage** `#E8EDE6`
+- Subtle accents
+- Card backgrounds, highlights
+
+### Neutral Colors
+
+**Charcoal Grey** `#3A3A3A`
+- Body text
+- High readability
+
+**Medium Grey** `#6B6B6B`
+- Secondary text
+- Captions, labels
+
+**Light Grey** `#E5E5E5`
+- Borders, dividers
+
+### Accent Colors
+
+**Success Green** `#5F9B6F`
+- Positive actions, confirmations
+
+**Alert Amber** `#E8A869`
+- Important information, highlights
+
+---
+
+## 6. Typography System
+
+### Font Families
+
+**Headings:**
+- English: **Poppins** (600, 700)
+- Marathi: **Mukta** (600, 700)
+- Clean, modern, excellent readability
+
+**Body Text:**
+- English: **Inter** (400, 500)
+- Marathi: **Noto Sans Devanagari** (400, 500)
+- Optimized for screen reading
+
+### Type Scale
+
+**Desktop:**
+- H1: 48-56px (Hero headlines)
+- H2: 36-42px (Section titles)
+- H3: 28-32px (Subsections)
+- H4: 20-24px (Cards, features)
+- Body: 16-18px (Main content)
+- Small: 14px (Captions, labels)
+
+**Mobile:**
+- H1: 32-36px
+- H2: 24-28px
+- H3: 20-22px
+- H4: 18px
+- Body: 16px
+- Small: 14px
+
+### Text Guidelines
+- Line height: 1.6-1.8 for body text
+- Maximum line length: 75 characters
+- Generous paragraph spacing
+- Left-aligned for Marathi, English can be centered for headings
+
+---
+
+## 7. Component Design System
+
+### Buttons
+
+**Primary CTA**
+- Background: Sage Green `#8B9D83`
+- Text: White
+- Padding: 16px 32px
+- Border-radius: 8px
+- Hover: Darken 10% + subtle lift
+- Font: 16px, 600 weight
+
+**Secondary CTA**
+- Background: Transparent
+- Border: 2px solid Sage Green
+- Text: Sage Green
+- Hover: Filled background
+
+**WhatsApp Button (Sticky)**
+- Background: #25D366 (WhatsApp green)
+- Icon + "संपर्क करा" text
+- Position: Bottom right, 20px from edges
+- Size: 60px × 60px (mobile), 70px auto (desktop)
+- Shadow: 0 4px 12px rgba(0,0,0,0.15)
+
+### Cards
+
+**Standard Card**
+- Background: White
+- Border: 1px solid Light Grey
+- Border-radius: 12px
+- Padding: 24px
+- Shadow: 0 2px 8px rgba(0,0,0,0.06)
+- Hover: Lift with deeper shadow
+
+**Feature Card**
+- Background: Light Sage
+- No border
+- Border-radius: 16px
+- Padding: 32px
+- Icon at top (64px size)
+
+### Icons
+- Style: Line icons (2px stroke)
+- Color: Soft Navy or Sage Green
+- Size: 24px (inline), 48px (features), 64px (section headers)
+- Library: Lucide or Feather Icons
+
+### Images
+- Border-radius: 12px for all images
+- Aspect ratios: 16:9 (hero), 4:3 (content), 1:1 (profiles)
+- Overlay for text: Linear gradient (transparent to rgba(0,0,0,0.4))
+- Lazy loading for performance
+
+---
+
+## 8. Layout & Grid System
+
+### Grid Structure
+- **Desktop:** 12-column grid, 1200px max-width
+- **Tablet:** 8-column grid, 768px max-width
+- **Mobile:** 4-column grid, full-width with 20px padding
+
+### Spacing Scale
+- **4px base unit**
+- xs: 8px
+- sm: 16px
+- md: 24px
+- lg: 32px
+- xl: 48px
+- 2xl: 64px
+- 3xl: 96px
+
+### Section Padding
+- Desktop: 80px top/bottom
+- Tablet: 60px top/bottom
+- Mobile: 40px top/bottom
+
+---
+
+## 9. Site Architecture
+
+### Main Navigation
+
+**Primary Menu (Desktop)**
+- Home
+- About VPP Group
+- Programs
+  - VPP (Adults)
+  - EKNAM (Children)
+- Our Mentor
+- Media & Stories
+- Blog
+- Contact
+
+**Mobile Menu**
+- Hamburger icon (top right)
+- Full-screen overlay menu
+- Same structure as desktop
+- Large touch targets (56px height)
+
+**Sticky Header Behavior**
+- Scrolls away on scroll down
+- Slides back on scroll up
+- Semi-transparent background with backdrop blur
+- Height: 80px (desktop), 64px (mobile)
+
+---
+
+## 10. Homepage Sections (Detailed UX Flow)
+
+### **Section 1: Hero Section**
+
+**Layout:**
+- Split layout: 60% content, 40% visual (desktop)
+- Stack on mobile: content first, visual below
+
+**Content Left:**
+- Headline (H1): "तुमच्या कुटुंबाचा आर्थिक भविष्य बदला"
+- Subheadline: "VPP आणि EKNAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण"
+- Two CTAs side by side:
+  - "WhatsApp वर संपर्क करा" (Primary)
+  - "अधिक जाणून घ्या" (Secondary, smooth scroll to next section)
+- Small trust indicators: "500+ families transformed" with icon
+
+**Visual Right:**
+- Hero image: Family in learning/business setting
+- Subtle animated elements (optional): Floating icons of growth
+- Background: Soft gradient from Cream to Light Sage
+
+**Mobile Adaptations:**
+- Full-width image at top (reduced height)
+- Content below with centered alignment
+- Stacked CTAs (full width)
+
+---
+
+### **Section 2: Our Goal & Mission**
+
+**Layout:**
+- Centered content, max-width 800px
+- Icon above headline
+
+**Content:**
+- Section label: "आमचा उद्देश" (14px, uppercase, Sage Green)
+- Headline (H2): "Beyond Motivation — Financial Conditioning"
+- Subtext: 3-4 short paragraphs explaining the mission
+- Visual representation: 3 columns
+
+**3 Core Pillars (Cards):**
+1. **Knowledge** - "पैसा हे ज्ञान आहे, नशीब नाही"
+2. **Systems** - "Motivation fades, money skills stay"
+3. **Values** - "Ethics and values are the base of business"
+
+**Visual Treatment:**
+- Each pillar in a card with icon
+- Light background, subtle hover effect
+- Numbers (01, 02, 03) in large, light Sage Green
+
+---
+
+### **Section 3: For Who? (Target Audience)**
+
+**Layout:**
+- Two-column grid (desktop), stack on mobile
+- Equal width columns with visual separation
+
+**Left Column: VPP (Adults)**
+- Icon: Briefcase or growth arrow
+- Headline: "VPP — Adults"
+- List of who it's for:
+  - ✓ Working professionals
+  - ✓ Housewives seeking income
+  - ✓ Business beginners
+  - ✓ Parents planning future
+- Background: White card with Light Sage border
+
+**Right Column: EKNAM (Children)**
+- Icon: Child with book or lightbulb
+- Headline: "EKNAM — Children (8-16)"
+- List:
+  - ✓ Early financial education
+  - ✓ Leadership skills
+  - ✓ Confidence building
+  - ✓ Practical money knowledge
+- Background: White card with Terracotta border
+
+**Visual Treatment:**
+- Cards have same height
+- Subtle shadow on hover
+- Link to respective program pages
+
+---
+
+### **Section 4: VPP × EKNAM Comparison Chart** ⭐ **HERO SECTION**
+
+**Purpose:**
+This is the conversion pivot — must be immediately clear and actionable.
+
+**Layout:**
+- Full-width container, centered content
+- Background: Soft Beige with subtle pattern
+- Max-width: 1000px
+
+**Chart Design:**
+
+**Table Structure:**
+| Aspect | VPP (Adults) | EKNAM (Children) |
+|--------|--------------|------------------|
+| **Focus** | Income growth & business | Money foundation & mindset |
+| **Age Group** | 22-55 years | 8-16 years |
+| **Outcome** | Multiple income streams | Financial confidence |
+| **Method** | Practical business training | Interactive learning |
+| **Duration** | Monthly sessions | Age-appropriate modules |
+
+**Visual Design:**
+- Header row: Soft Navy background, white text
+- Alternating row colors: White and Light Sage
+- Clear dividing line between VPP and EKNAM columns
+- Icons in each cell for quick scanning
+- Mobile: Stack into accordion style
+
+**Below Chart - Decision Section:**
+
+**Headline:** "तुम्हाला वाटतं तुम्ही खालीलपैकी एकात बसता?"
+
+**3 Option Cards (Side by side):**
+
+**Option 1: VPP**
+- Card with Sage Green border
+- Icon: Briefcase
+- "I'm an adult seeking growth"
+- CTA: "Start with VPP"
+
+**Option 2: EKNAM**
+- Card with Terracotta border
+- Icon: Child's face
+- "I want my child to learn"
+- CTA: "Explore EKNAM"
+
+**Option 3: Both**
+- Card with combined colors
+- Icon: Family
+- "Family transformation"
+- CTA: "Let's discuss both"
+
+**Mobile:** Stack vertically, full-width cards
+
+---
+
+### **Section 5: Immediate Contact CTA**
+
+**Layout:**
+- Clean, focused section
+- Background: Sage Green
+- White text
+
+**Content:**
+- Headline: "तयार आहात का तुमचा आर्थिक प्रवास सुरू करायला?"
+- Subtext: "आमच्या टीमशी बोला आणि तुमच्या गरजेनुसार योग्य कार्यक्रम निवडा"
+
+**CTAs (Side by side):**
+- WhatsApp (icon + number)
+- Call Now (icon + number)
+- Email (icon + address)
+
+**Visual:**
+- Large phone icon or family consultation image
+- Contact cards with hover states
+
+---
+
+### **Section 6: Programs & Services**
+
+**Layout:**
+- Grid: 2 columns (desktop), 1 column (mobile)
+- Tabbed interface option: "VPP Programs" | "EKNAM Programs"
+
+**VPP Programs Cards:**
+1. **Monthly Group Sessions**
+   - Icon, title, short description
+   - Duration, format info
+   - "Learn More" link
+   
+2. **Tailored Individual Coaching**
+   - Custom business guidance
+   - One-on-one mentorship
+   
+3. **Business Foundation Workshop**
+   - Intensive learning
+   - Practical implementation
+
+**EKNAM Programs Cards:**
+1. **Children's Money Bootcamp**
+   - Age-appropriate modules
+   - Interactive activities
+   
+2. **Leadership Development**
+   - Confidence building
+   - Decision-making skills
+   
+3. **Practical Finance Workshop**
+   - Real-world scenarios
+   - Learning by doing
+
+**Each Card:**
+- White background
+- 12px border-radius
+- Icon at top (Sage Green)
+- Title (H4)
+- Short description (3-4 lines)
+- "View Details" link
+- Hover: Subtle lift + shadow
+
+---
+
+### **Section 7: Meet Your Mentor**
+
+**Layout:**
+- Split layout: 40% image, 60% content (desktop)
+- Stack on mobile
+
+**Left: Founder Image**
+- Professional but approachable photo
+- Circular or rounded rectangle frame
+- Soft shadow
+- Background: Light Sage gradient
+
+**Right: Content**
+- Label: "आमचा मार्गदर्शक"
+- Name + Designation
+- Short bio (100-150 words)
+  - Years of experience
+  - Areas of expertise
+  - Teaching philosophy
+- Key achievement numbers:
+  - 500+ families guided
+  - 15+ years experience
+  - 50+ workshops conducted
+
+**Expandable Poem Section:**
+- Accordion component
+- Closed by default
+- Label: "मनातून आलेले शब्द — Founder's Message"
+- Icon: Plus/Minus toggle
+- Expanded: Shows poem in styled format
+- Background: Light Sage when expanded
+
+**Mobile:** Image top, content below, full-width
+
+---
+
+### **Section 8: Our Process**
+
+**Layout:**
+- Horizontal timeline (desktop)
+- Vertical timeline (mobile)
+
+**4 Steps:**
+
+**Step 1: Connect**
+- Icon: Chat bubble
+- WhatsApp/Call consultation
+- Understanding your goals
+
+**Step 2: Assess**
+- Icon: Magnifying glass
+- Identify right program
+- Discuss expectations
+
+**Step 3: Start Learning**
+- Icon: Book/Growth
+- Join sessions
+- Practical implementation
+
+**Step 4: Transform**
+- Icon: Trophy/Star
+- Achieve financial goals
+- Ongoing support
+
+**Visual Design:**
+- Numbers in large, light Sage Green (60px)
+- Connecting line between steps (dashed)
+- Icons in Soft Navy
+- Cards with white background
+
+---
+
+### **Section 9: What You Will Experience** ❤️ **Heart Section**
+
+**Purpose:**
+Emotional connection — show transformation, not just features.
+
+**Layout:**
+- Centered content
+- Testimonial-style cards
+- Background: Gradient from Cream to Light Sage
+
+**Headline:** "तुमचा प्रवास कसा असेल?"
+
+**Experience Cards (3 columns, 2 rows):**
+
+1. **"पहिल्यांदाच मी माझ्या पैशांचा मालक झाले"**
+   - Icon: Key
+   - Short story of income independence
+   
+2. **"माझं लहान व्यवसाय आता उभं आहे"**
+   - Icon: Shop/Building
+   - Business start story
+   
+3. **"माझं मुलं आता पैशांबद्दल विचार करतात"**
+   - Icon: Lightbulb
+   - Parent's perspective on child learning
+   
+4. **"I now have 3 income streams"**
+   - Icon: Coins
+   - Multiple income success
+   
+5. **"मला माझे मूल्य समजले"**
+   - Icon: Heart
+   - Self-worth and confidence
+   
+6. **"No more salary dependency fear"**
+   - Icon: Freedom/Bird
+   - Financial independence
+
+**Visual Treatment:**
+- Each card: White background, subtle shadow
+- Quotation marks in large Sage Green
+- Name/role below each quote (optional: photo)
+- Hover: Lift effect
+
+---
+
+### **Section 10: Media & Social Proof**
+
+**Layout:**
+- Gallery grid: 3 columns (desktop), 2 (tablet), 1 (mobile)
+- Masonry layout (Pinterest-style)
+
+**Content:**
+- Workshop photos
+- Training sessions
+- Family interactions
+- Achievement moments
+- Event snapshots
+
+**Design:**
+- Lightbox on click
+- Overlay with caption on hover
+- "View Full Gallery" CTA to /media page
+
+---
+
+### **Section 11: Latest Insights (Blog Preview)**
+
+**Layout:**
+- 3 featured blog cards
+- Horizontal scroll on mobile
+
+**Each Card:**
+- Featured image (16:9)
+- Category label (small pill)
+- Headline (H4)
+- Excerpt (2 lines)
+- Read time + "Read More" link
+- Date
+
+**CTA:** "View All Articles" → /blog
+
+---
+
+### **Section 12: Final CTA Section**
+
+**Layout:**
+- Full-width, centered
+- Background: Sage Green
+- White text
+
+**Content:**
+- Large headline: "तुमचा आर्थिक प्रवास आजपासून सुरू करा"
+- Subtext: "एक संपर्क तुमचं आयुष्य बदलू शकतो"
+- Primary CTA: "आज संपर्क करा" (WhatsApp)
+- Trust line: "No spam. Only growth."
+
+**Visual:**
+- Illustration or icon set showing growth journey
+- Subtle background pattern
+
+---
+
+### **Footer**
+
+**Layout:**
+- 4 columns (desktop), 2 (tablet), 1 (mobile)
+- Background: Soft Navy
+- Text: White/light grey
+
+**Column 1: Brand**
+- VPP Group logo
+- Tagline
+- Social media icons
+
+**Column 2: Quick Links**
+- Home
+- About
+- Programs
+- Contact
+
+**Column 3: Programs**
+- VPP for Adults
+- EKNAM for Children
+- Workshops
+- Blog
+
+**Column 4: Contact**
+- Address
+- Phone
+- Email
+- WhatsApp
+- Office hours
+
+**Bottom Bar:**
+- Copyright
+- Privacy Policy
+- Terms of Use
+- Site by [Developer]
+
+---
+
+## 11. Inner Pages Design
+
+### **About VPP Group Page**
+
+**Sections:**
+1. Hero: Story origin
+2. Mission & Vision (side by side cards)
+3. Core Values (grid of 4-6 values)
+4. Impact Numbers (animated counters)
+5. Timeline of milestones
+6. Team (if applicable)
+
+---
+
+### **Programs Page**
+
+**Layout:**
+- Toggle/Tab: VPP | EKNAM
+- Each program in detail card format
+
+**Program Card Structure:**
+- Program name
+- Ideal for (audience)
+- What you'll learn (bullet points)
+- Duration & format
+- Investment (if public)
+- Testimonial snippet
+- CTA: "Enroll" or "Learn More"
+
+---
+
+### **Mentor Page**
+
+**Sections:**
+1. Hero: Large photo + introduction
+2. Philosophy & approach
+3. Experience journey
+4. Teaching methodology
+5. Achievements & impact
+6. Full poem section
+7. CTA: "Book a consultation"
+
+---
+
+### **EKNAM Foundation Page**
+
+**Design Theme:**
+- Lighter, playful colors
+- Child-friendly visuals
+- Parent-focused copy
+
+**Sections:**
+1. Hero: "Why early financial education?"
+2. What children learn (illustrated cards)
+3. Age-wise curriculum
+4. Learning methodology
+5. Parent testimonials
+6. Photo gallery of sessions
+7. CTA: "Register your child"
+
+**Visual Elements:**
+- Illustrations of children learning
+- Icons for different skills
+- Before/After scenarios
+- Parent-child interaction photos
+
+---
+
+### **Media & Gallery Page**
+
+**Layout:**
+- Filterable gallery
+- Categories: Workshops | Events | Success Stories | Press
+
+**Grid:**
+- Masonry layout
+- Lightbox view
+- Video embeds for testimonials
+
+---
+
+### **Blog Page**
+
+**Layout:**
+- Featured post at top (large card)
+- Grid of recent posts (3 columns)
+- Sidebar: Categories, Popular Posts
+
+**Single Blog Post:**
+- Featured image
+- Reading time
+- Table of contents (for long posts)
+- Share buttons
+- Related posts at bottom
+- Author bio
+- Comment/feedback section
+
+---
+
+### **Contact Page**
+
+**Layout:**
+- Split: 50% form, 50% information
+
+**Left: Contact Form**
+- Name
+- Phone
+- Email
+- Interested in: [VPP / EKNAM / Both] (radio)
+- Message
+- Submit button (Sage Green)
+- Privacy note below
+
+**Right: Information**
+- Office address with map
+- Phone numbers
+- Email
+- WhatsApp
+- Office hours
+- Directions
+- Social media
+
+**Below:** FAQ accordion with common questions
+
+---
+
+## 12. Interaction & Animation Guidelines
+
+### Micro-interactions
+
+**Buttons:**
+- Scale: 1.02 on hover
+- Transition: 200ms ease-out
+- Shadow lift on hover
+
+**Cards:**
+- Translate Y: -4px on hover
+- Shadow: 0 8px 16px on hover
+- Transition: 300ms ease
+
+**Links:**
+- Underline slide-in on hover
+- Color change: 200ms
+
+### Page Transitions
+- Smooth scroll to sections (1000ms)
+- Fade-in for images (lazy load)
+- Stagger animation for lists (50ms delay each)
+
+### Scroll Animations
+- Fade up: Sections appear from bottom
+- Trigger: When 20% of element is visible
+- Duration: 600ms
+- Easing: ease-out
+
+### Loading States
+- Skeleton screens for content
+- Spinner for form submissions
+- Progress indicator for multi-step forms
+
+---
+
+## 13. Accessibility Requirements
+
+### WCAG 2.1 AA Compliance
+
+**Color Contrast:**
+- Text on Cream: Minimum 4.5:1
+- All text readable on backgrounds
+- Link colors distinguishable
+
+**Keyboard Navigation:**
+- All interactive elements tabbable
+- Focus indicators visible (2px Sage Green outline)
+- Skip to content link
+
+**Screen Readers:**
+- Alt text for all images
+- ARIA labels for icons
+- Semantic HTML structure
+- Heading hierarchy
+
+**Forms:**
+- Labels for all inputs
+- Error messages clear and helpful
+- Success confirmations
+
+**Mobile:**
+- Touch targets minimum 44×44px
+- No hover-only interactions
+- Pinch to zoom enabled
+
+---
+
+## 14. Performance Requirements
+
+### Speed Targets
+- First Contentful Paint: <1.5s
+- Largest Contentful Paint: <2.5s
+- Time to Interactive: <3.5s
+- Total Page Size: <2MB
+
+### Optimization Strategies
+- Image optimization (WebP format)
+- Lazy loading for images
+- Code splitting
+- Minified CSS/JS
+- CDN for static assets
+- Browser caching
+- Font subsetting
+
+---
+
+## 15. SEO Requirements
+
+### On-Page SEO
+
+**Meta Tags:**
+- Unique title for each page (50-60 characters)
+- Meta descriptions (150-160 characters)
+- Open Graph tags for social sharing
+- Twitter Card tags
+
+**Structured Data:**
+- Organization schema
+- LocalBusiness schema
+- Course schema (for programs)
+- Article schema (for blog)
+- Person schema (for mentor)
+
+**Content:**
+- H1 once per page
+- Logical heading hierarchy
+- Internal linking structure
+- Alt text for images
+- Descriptive URLs
+
+### Technical SEO
+- XML sitemap
+- Robots.txt
+- SSL certificate
+- Mobile-friendly test passing
+- Core Web Vitals optimization
+- Canonical URLs
+
+### Local SEO
+- Google My Business integration
+- NAP consistency (Name, Address, Phone)
+- Local keywords in content
+- Location pages if multiple offices
+
+---
+
+## 16. Analytics & Tracking
+
+### Implementation
+
+**Google Analytics 4:**
+- Pageview tracking
+- Event tracking:
+  - CTA clicks
+  - Form submissions
+  - WhatsApp button clicks
+  - Call button clicks
+  - Video plays
+  - Scroll depth
+  - Time on page
+
+**Facebook Pixel:**
+- Conversion tracking
+- Retargeting setup
+
+**Hotjar/Microsoft Clarity:**
+- Heatmaps
+- Session recordings
+- User feedback polls
+
+### Conversion Goals
+1. WhatsApp button click
+2. Call button click
+3. Contact form submission
+4. Program page visits
+5. Email clicks
+6. Newsletter signup (if implemented)
+
+---
+
+## 17. Content Management
+
+### CMS Requirements
+
+**Easy Editing For:**
+- Homepage hero text
+- Program descriptions
+- Blog posts
+- Gallery images
+- Testimonials
+- Contact information
+
+**Recommended CMS:**
+- WordPress (with Elementor/Bricks)
+- Webflow
+- Framer (for modern, code-light)
+
+### Content Updates
+- Blog: Weekly capability
+- Gallery: Easy image upload
+- Programs: Editable cards
+- Contact info: Quick update without developer
+
+---
+
+## 18. Security Requirements
+
+### SSL Certificate
+- HTTPS everywhere
+- Secure form submissions
+
+### Form Protection
+- reCAPTCHA v3
+- Honeypot fields
+- Rate limiting
+
+### Data Privacy
+- GDPR compliance (if EU users)
+- Privacy policy page
+- Cookie consent banner
+- Data encryption
+
+### Backups
+- Daily automated backups
+- Version control for code
+- Database backups
+
+---
+
+## 19. Mobile Experience Enhancements
+
+### Touch Optimizations
+- Swipe gestures for galleries
+- Pull-to-refresh (if applicable)
+- Smooth momentum scrolling
+
+### Mobile-Specific Features
+- Click-to-call phone numbers
+- Click-to-WhatsApp button
+- Google Maps integration
+- Share buttons for native sharing
+
+### Progressive Web App (Optional Phase 2)
+- Add to home screen
+- Offline capability for blog
+- Push notifications for updates
+
+---
+
+## 20. Testing Requirements
+
+### Browser Testing
+- Chrome (latest 2 versions)
+- Safari (latest 2 versions)
+- Firefox (latest 2 versions)
+- Edge (latest 2 versions)
+
+### Device Testing
+- Desktop: 1920px, 1440px, 1366px
+- Tablet: iPad, iPad Pro
+- Mobile: iPhone SE, iPhone 12/13/14, Samsung Galaxy S20/S21
+
+### Functionality Testing
+- All forms submit correctly
+- All links work
+- All CTAs functional
+- Responsive images load
+- Videos play
+- WhatsApp links work
+- Phone links work
+- Email links work
+
+### Performance Testing
+- Lighthouse scores (target: 90+)
+- GTmetrix analysis
+- PageSpeed Insights
+- Mobile speed test
+
+---
+
+## 21. Launch Checklist
+
+### Pre-Launch
+- [ ] All content finalized and proofread
+- [ ] All images optimized
+- [ ] SEO meta tags implemented
+- [ ] Analytics installed and tested
+- [ ] Forms tested and working
+- [ ] Mobile responsive on all pages
+- [ ] Browser testing complete
+- [ ] SSL certificate installed
+- [ ] Favicon added
+- [ ] 404 page designed
+- [ ] Privacy policy page live
+- [ ] Contact information verified
+
+### Launch Day
+- [ ] DNS configured
+- [ ] Redirects set up (if redesign)
+- [ ] Submit sitemap to Google
+- [ ] Test all critical user paths
+- [ ] Confirm analytics tracking
+- [ ] Social media graphics ready
+
+### Post-Launch (Week 1)
+- [ ] Monitor analytics
+- [ ] Check for broken links
+- [ ] Review form submissions
+- [ ] Collect user feedback
+- [ ] Fix any bugs
+- [ ] Performance optimization
+
+---
+
+## 22. Future Enhancements (Phase 2-3)
+
+### Phase 2 (3-6 months)
+- Online course registration system
+- Payment gateway integration
+- Student/parent dashboard
+- Email automation for leads
+- Testimonial submission form
+- Newsletter signup and automation
+
+### Phase 3 (6-12 months)
+- Full LMS (Learning Management System)
+- Live webinar integration
+- Mobile app (iOS/Android)
+- Community forum
+- Referral program
+- Advanced analytics dashboard
+
+### Ongoing
+- Monthly blog posts
+- Quarterly gallery updates
+- Program additions
+- Seasonal campaigns
+- SEO optimization
+- Conversion rate optimization
+
+---
+
+## 23. Brand Voice & Messaging
+
+### Tone of Voice
+
+**VPP (Adults):**
+- Aspirational but practical
+- Confident without arrogance
+- Empowering, not preachy
+- Money-focused, value-anchored
+- Friend + mentor = guide
+
+**EKNAM (Children/Parents):**
+- Warm and encouraging
+- Optimistic about future
+- Parent-first language
+- Child outcomes in focus
+- Safe, trusted, proven
+
+### Writing Style
+- Short sentences
+- Active voice
+- Specific numbers over vague claims
+- "You" language (user-focused)
+- Mix of Marathi emotion + English clarity
+- No jargon
+
+### Words to Use
+✅ Transform, Growth, Freedom, Foundation, Skills, Practical, Real, Proven, Simple, Clear, Family, Future
+
+### Words to Avoid
+❌ Manifestation, Spiritual, Universe, Vibrations, Energy, Coaching (use "guidance/training"), Get rich quick
+
+---
+
+## 24. Competitive Differentiators
+
+### What Makes VPP Different
+
+**To Emphasize:**
+1. **Dual Offering:** Adults AND children (rare in market)
+2. **Money-First:** Not motivation or spirituality
+3. **Practical:** Real business skills, not theory
+4. **Values-Based:** Ethics + money together
+5. **Marathi Roots:** Local language comfort
+6. **Family Transformation:** Generational impact
+
+### Messaging Hierarchy
+1. Financial transformation (primary)
+2. Practical education (secondary)
+3. Values and ethics (foundation)
+4. Family and future (emotional connection)
+
+---
+
+## 25. Success Indicators (6-Month Review)
+
+### Traffic Goals
+- Monthly visitors: 2,000+
+- Page views: 8,000+
+- Average session: 2+ minutes
+- Bounce rate: <45%
+
+### Conversion Goals
+- WhatsApp inquiries: 80+ per month
+- Contact form submissions: 50+ per month
+- Program page visits: 40% of traffic
+- Blog engagement: 30% of traffic
+
+### Engagement Goals
+- Social shares: 100+ per month
+- Return visitors: 30%+
+- Email signups: 150+ (if implemented)
+
+### Business Goals
+- Qualified leads: 30+ per month
+- Enrollment increase: 25% over pre-website
+- Brand search volume: 50+ searches/month for "VPP Group"
+
+---
+
+## 26. One-Page Summary
+
+### The VPP × EKNAM Website in One Breath
+
+**Who:** Marathi-speaking families seeking financial transformation
+
+**What:** Dual-track financial education platform (Adults + Children)
+
+**Why:** Money brings them in. Systems educate them. Values keep them.
+
+**How:** Clean, warm, mobile-first design with instant clarity, strong CTAs, and human connection
+
+**Design:** Light, welcoming colors (Sage, Terracotta, Cream) with modern typography and generous white space
+
+**Goal:** Convert 5-8% of visitors into qualified WhatsApp/call leads
+
+**Differentiator:** Only platform combining adult income growth + child money foundation with values-first approach
+
+---
+
+## 27. Handoff Documents Included
+
+When sharing this PRD, also provide:
+
+✅ **Sitemap:** Visual page structure
+✅ **Wireframes:** Low-fidelity sketches (optional)
+✅ **Content Doc:** Exact copy for each section
+✅ **Asset List:** Required photos, icons, videos
+✅ **Color Swatches:** Hex codes + usage guide
+✅ **Font Guide:** Families, weights, sizes
+✅ **Component Library:** Buttons, cards, forms design specs
+✅ **SEO Keyword Sheet:** Target keywords per page
+
+---
+
+## 28. Questions for Design Team
+
+Before starting, confirm:
+
+1. **Platform preference?** (WordPress/Webflow/Framer/Custom)
+2. **Timeline?** (Development duration)
+3. **Budget?** (For scope alignment)
+4. **Content ready?** (Text, images, videos)
+5. **Hosting?** (Managed vs. self-hosted)
+6. **Domain?** (Already owned?)
+7. **Analytics access?** (GA4 setup)
+8. **Social media links?** (Active accounts)
+
+---
+
+## Final Notes
+
+> **This PRD represents a complete, modern, conversion-optimized website designed for trust, clarity, and action.**
+
+The light color palette creates warmth and approachability while the structured UX ensures visitors understand the offering within seconds and feel compelled to take action.
+
+**Core Philosophy:**
+- Light, not heavy
+- Clear, not clever
+- Human, not corporate
+- Action, not browsing
+
+---
+
+**Document Version:** 2.0 Enhanced UI/UX
+**Last Updated:** February 2026
+**Status:** Ready for Design & Development
+
+---
+
+🎯 **Next Steps:**
+1. Review and approve this PRD
+2. Share with design/development team
+3. Create wireframes and mockups
+4. Develop content copy
+5. Begin development
+6. Launch and optimize
