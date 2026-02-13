@@ -544,7 +544,7 @@ function MentorSection() {
             <img
               src={mentorPhoto}
               alt="Founder & Mentor"
-              className="w-3/4 max-w-[280px] md:w-full md:max-w-none object-contain mx-auto"
+              className="w-full max-w-[320px] md:max-w-none object-contain mx-auto brightness-105 contrast-105"
               style={{ mixBlendMode: "multiply" }}
             />
           </motion.div>
