@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { useSEO } from "@/lib/seo";
-import mentorPhoto from "@assets/WhatsApp_Image_2026-02-12_at_8.09.16_PM_1770963160605.jpeg";
+import mentorPhoto from "@assets/image_1770963926658.png";
 import {
   ArrowRight,
   Briefcase,
