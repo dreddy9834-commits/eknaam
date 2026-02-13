@@ -48,28 +48,16 @@ function HeroSection() {
   return (
     <section className="relative min-h-[90vh] flex items-center overflow-hidden" data-testid="section-hero">
       <div className="absolute inset-0 z-0">
-        <img
+        <motion.img
           src="/images/hero-family.png"
           alt="Family learning together"
           className="w-full h-full object-cover"
+          initial={{ scale: 1.15 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 8, ease: "easeOut" }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
       </div>
-
-      <motion.div
-        className="absolute top-16 right-10 md:top-24 md:right-24 w-28 h-28 md:w-40 md:h-40 border-t-4 border-r-4 rounded-none z-10"
-        style={{ borderColor: "rgba(139,157,131,0.6)" }}
-        initial={{ opacity: 0, scale: 0.7 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8, delay: 0.8 }}
-      />
-      <motion.div
-        className="absolute bottom-16 left-6 md:bottom-24 md:left-20 w-28 h-28 md:w-40 md:h-40 border-b-4 border-l-4 rounded-none z-10"
-        style={{ borderColor: "rgba(212,137,107,0.6)" }}
-        initial={{ opacity: 0, scale: 0.7 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8, delay: 1.0 }}
-      />
 
       <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32 md:py-40">
         <motion.div
