@@ -123,6 +123,44 @@ function HeroSection() {
   );
 }
 
+function HooklineSection() {
+  return (
+    <section className="py-10 md:py-14" style={{ backgroundColor: "#4A5F7F" }} data-testid="section-hookline">
+      <div className="max-w-[800px] mx-auto px-5 text-center">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
+          variants={stagger}
+        >
+          <motion.p
+            variants={fadeUp}
+            className="text-lg sm:text-xl md:text-2xl font-semibold text-white leading-relaxed mb-2"
+            style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
+          >
+            तुम्ही रोज पैसे कमावता
+          </motion.p>
+          <motion.p
+            variants={fadeUp}
+            className="text-base sm:text-lg md:text-xl text-white/80 leading-relaxed mb-6"
+            style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
+          >
+            पण पैशांचा अर्थ समजावून कोणी सांगितलं आहे का?
+          </motion.p>
+          <motion.div variants={fadeUp}>
+            <a href="#mission">
+              <Button data-testid="button-start-understanding" className="gap-2 px-6" style={{ backgroundColor: "#D4896B", borderColor: "#D4896B" }}>
+                समजून घ्या — Start Understanding
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+            </a>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
 function MissionSection() {
   const pillars = [
     {
@@ -796,6 +834,7 @@ export default function Home() {
   return (
     <div>
       <HeroSection />
+      <HooklineSection />
       <MissionSection />
       <TargetAudienceSection />
       <ComparisonSection />
