@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { useSEO } from "@/lib/seo";
+import mentorPhoto from "@assets/WhatsApp_Image_2026-02-12_at_8.09.16_PM_1770963160605.jpeg";
 import {
   ArrowRight,
   Briefcase,
@@ -543,7 +544,7 @@ function MentorSection() {
             <div className="relative max-w-[320px] mx-auto">
               <div className="absolute inset-0 rounded-md" style={{ backgroundColor: "#E8EDE6", transform: "rotate(3deg)" }} />
               <img
-                src="/images/mentor.png"
+                src={mentorPhoto}
                 alt="Founder & Mentor"
                 className="relative rounded-md w-full object-cover shadow-md"
                 style={{ maxHeight: "420px" }}
