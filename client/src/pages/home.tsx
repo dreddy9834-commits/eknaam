@@ -66,83 +66,79 @@ function SectionLabel({ children }: { children: string }) {
 
 function HeroSection() {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden" data-testid="section-hero">
-      <div className="absolute inset-0 z-0">
-        <motion.img
-          src="/images/hero-family.png"
-          alt="Family learning together"
-          className="w-full h-full object-cover"
-          initial={{ scale: 1.15 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 8, ease: "easeOut" }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
+    <section className="relative flex flex-col overflow-hidden" data-testid="section-hero">
+      <div className="relative min-h-[80vh] flex items-center">
+        <div className="absolute inset-0 z-0">
+          <motion.img
+            src="/images/hero-family.png"
+            alt="Family learning together"
+            className="w-full h-full object-cover"
+            initial={{ scale: 1.15 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 8, ease: "easeOut" }}
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
+        </div>
+
+        <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32 md:py-40">
+          <motion.div
+            initial="hidden"
+            animate="visible"
+            variants={stagger}
+            className="max-w-2xl"
+          >
+            <motion.h1
+              variants={fadeUp}
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight mb-5"
+              style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
+            >
+              तुमच्या कुटुंबाचा आर्थिक भविष्य बदला
+            </motion.h1>
+            <motion.p
+              variants={fadeUp}
+              className="text-white/80 text-lg md:text-xl mb-8 leading-relaxed max-w-xl"
+            >
+              VPP आणि EKNAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण जे तुमच्या कुटुंबाला आर्थिक स्वातंत्र्य देईल.
+            </motion.p>
+            <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3">
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+                <Button data-testid="button-hero-whatsapp" className="gap-2 text-base px-6" style={{ backgroundColor: "#25D366", borderColor: "#25D366" }}>
+                  <SiWhatsapp className="w-5 h-5" />
+                  WhatsApp वर संपर्क करा
+                </Button>
+              </a>
+              <a href="#mission">
+                <Button variant="outline" data-testid="button-hero-learn-more" className="gap-2 text-base px-6 text-white border-white/30 bg-white/10 backdrop-blur-sm">
+                  अधिक जाणून घ्या
+                  <ArrowRight className="w-4 h-4" />
+                </Button>
+              </a>
+            </motion.div>
+            <motion.div variants={fadeUp} className="mt-8 flex items-center gap-2 text-white/60 text-sm">
+              <Users className="w-4 h-4" />
+              <span>500+ families transformed</span>
+            </motion.div>
+          </motion.div>
+        </div>
       </div>
 
-      <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32 md:py-40">
+      <div className="relative z-10 py-8 md:py-10 text-center" style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(74,95,127,0.95) 40%, #4A5F7F 100%)" }}>
         <motion.div
           initial="hidden"
           animate="visible"
           variants={stagger}
-          className="max-w-2xl"
-        >
-          <motion.h1
-            variants={fadeUp}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight mb-5"
-            style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
-          >
-            तुमच्या कुटुंबाचा आर्थिक भविष्य बदला
-          </motion.h1>
-          <motion.p
-            variants={fadeUp}
-            className="text-white/80 text-lg md:text-xl mb-8 leading-relaxed max-w-xl"
-          >
-            VPP आणि EKNAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण जे तुमच्या कुटुंबाला आर्थिक स्वातंत्र्य देईल.
-          </motion.p>
-          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3">
-            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
-              <Button data-testid="button-hero-whatsapp" className="gap-2 text-base px-6" style={{ backgroundColor: "#25D366", borderColor: "#25D366" }}>
-                <SiWhatsapp className="w-5 h-5" />
-                WhatsApp वर संपर्क करा
-              </Button>
-            </a>
-            <a href="#mission">
-              <Button variant="outline" data-testid="button-hero-learn-more" className="gap-2 text-base px-6 text-white border-white/30 bg-white/10 backdrop-blur-sm">
-                अधिक जाणून घ्या
-                <ArrowRight className="w-4 h-4" />
-              </Button>
-            </a>
-          </motion.div>
-          <motion.div variants={fadeUp} className="mt-8 flex items-center gap-2 text-white/60 text-sm">
-            <Users className="w-4 h-4" />
-            <span>500+ families transformed</span>
-          </motion.div>
-        </motion.div>
-      </div>
-    </section>
-  );
-}
-
-function HooklineSection() {
-  return (
-    <section className="py-10 md:py-14" style={{ backgroundColor: "#4A5F7F" }} data-testid="section-hookline">
-      <div className="max-w-[800px] mx-auto px-5 text-center">
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
-          variants={stagger}
+          className="max-w-[800px] mx-auto px-5"
         >
           <motion.p
             variants={fadeUp}
-            className="text-lg sm:text-xl md:text-2xl font-semibold text-white leading-relaxed mb-2"
+            className="text-lg sm:text-xl md:text-2xl font-semibold text-white leading-relaxed mb-1"
             style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
           >
             तुम्ही रोज पैसे कमावता
           </motion.p>
           <motion.p
             variants={fadeUp}
-            className="text-base sm:text-lg md:text-xl text-white/80 leading-relaxed mb-6"
+            className="text-sm sm:text-base md:text-lg text-white/75 leading-relaxed mb-5"
             style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
           >
             पण पैशांचा अर्थ समजावून कोणी सांगितलं आहे का?
@@ -834,7 +830,6 @@ export default function Home() {
   return (
     <div>
       <HeroSection />
-      <HooklineSection />
       <MissionSection />
       <TargetAudienceSection />
       <ComparisonSection />
