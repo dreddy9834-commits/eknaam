@@ -531,41 +531,31 @@ function ProgramsPreviewSection() {
 
 function MentorSection() {
   return (
-    <section className="py-16 md:py-24" style={{ backgroundColor: "#F5F1EB" }} data-testid="section-mentor">
-      <div className="max-w-[1200px] mx-auto px-5">
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            variants={fadeUp}
-            className="md:col-span-2"
-          >
-            <div className="relative max-w-[320px] mx-auto">
-              <div className="absolute inset-0 rounded-md" style={{ backgroundColor: "#E8EDE6", transform: "rotate(3deg)" }} />
-              <img
-                src={mentorPhoto}
-                alt="Founder & Mentor"
-                className="relative rounded-md w-full object-cover shadow-md"
-                style={{ maxHeight: "420px" }}
-              />
-            </div>
-          </motion.div>
+    <section className="relative overflow-hidden" data-testid="section-mentor">
+      <div className="absolute inset-0">
+        <img
+          src={mentorPhoto}
+          alt="Founder & Mentor"
+          className="w-full h-full object-cover object-top"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#2A3A4F]/90 via-[#2A3A4F]/80 to-[#2A3A4F]/40 md:to-transparent" />
+      </div>
 
+      <div className="relative max-w-[1200px] mx-auto px-5 py-20 md:py-28">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             variants={stagger}
-            className="md:col-span-3"
           >
             <motion.div variants={fadeUp}>
               <SectionLabel>आमचा मार्गदर्शक</SectionLabel>
             </motion.div>
-            <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl font-bold mb-2" style={{ color: "#4A5F7F" }}>
+            <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl font-bold mb-2 text-white">
               Meet Your Mentor
             </motion.h2>
-            <motion.p variants={fadeUp} className="text-muted-foreground text-sm mb-6 leading-relaxed">
+            <motion.p variants={fadeUp} className="text-white/80 text-sm mb-6 leading-relaxed">
               With over 15 years of experience in financial education and business mentorship, our founder has guided hundreds of families toward financial independence. His practical, values-based approach makes complex financial concepts accessible to everyone — from young children to working professionals.
             </motion.p>
 
@@ -575,9 +565,9 @@ function MentorSection() {
                 { num: "15+", label: "Years Experience" },
                 { num: "50+", label: "Workshops" },
               ].map((stat) => (
-                <div key={stat.label} className="text-center p-3 rounded-md" style={{ backgroundColor: "#E8EDE6" }}>
-                  <span className="text-xl font-bold block" style={{ color: "#8B9D83" }}>{stat.num}</span>
-                  <span className="text-xs text-muted-foreground">{stat.label}</span>
+                <div key={stat.label} className="text-center p-3 rounded-md bg-white/10 backdrop-blur-sm">
+                  <span className="text-xl font-bold block" style={{ color: "#D4896B" }}>{stat.num}</span>
+                  <span className="text-xs text-white/70">{stat.label}</span>
                 </div>
               ))}
             </motion.div>
@@ -585,11 +575,11 @@ function MentorSection() {
             <motion.div variants={fadeUp}>
               <Accordion type="single" collapsible>
                 <AccordionItem value="poem" className="border-b-0">
-                  <AccordionTrigger className="text-sm font-medium hover:no-underline" style={{ color: "#4A5F7F" }}>
+                  <AccordionTrigger className="text-sm font-medium hover:no-underline text-white/90">
                     मनातून आलेले शब्द — Founder's Message
                   </AccordionTrigger>
                   <AccordionContent>
-                    <div className="p-4 rounded-md text-sm leading-relaxed" style={{ backgroundColor: "#E8EDE6", color: "#4A5F7F" }}>
+                    <div className="p-4 rounded-md text-sm leading-relaxed bg-white/10 backdrop-blur-sm text-white/90">
                       <p className="italic">
                         "पैसा कमावणे हे कौशल्य आहे, पण ते टिकवणे हे ज्ञान आहे. आम्ही तुम्हाला दोन्ही शिकवतो — कारण तुमच्या कुटुंबाचे भविष्य तुमच्या हातात आहे."
                       </p>
