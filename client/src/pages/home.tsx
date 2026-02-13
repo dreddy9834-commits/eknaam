@@ -539,12 +539,12 @@ function MentorSection() {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             variants={fadeUp}
-            className="flex justify-center"
+            className="flex justify-center items-center"
           >
             <img
               src={mentorPhoto}
               alt="Founder & Mentor"
-              className="w-full max-w-[400px] md:max-w-none object-contain"
+              className="w-3/4 max-w-[280px] md:w-full md:max-w-none object-contain mx-auto"
               style={{ mixBlendMode: "multiply" }}
             />
           </motion.div>
