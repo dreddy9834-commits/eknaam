@@ -545,7 +545,7 @@ function MentorSection() {
               src={mentorPhoto}
               alt="Founder & Mentor"
               className="w-full max-w-[400px] object-contain"
-              style={{ maxHeight: "520px" }}
+              style={{ maxHeight: "520px", mixBlendMode: "multiply" }}
             />
           </motion.div>
 
