@@ -541,12 +541,30 @@ function MentorSection() {
             variants={fadeUp}
             className="flex justify-center items-center"
           >
-            <img
-              src={mentorPhoto}
-              alt="Founder & Mentor"
-              className="w-full max-w-[320px] md:max-w-none object-contain mx-auto brightness-105 contrast-105"
-              style={{ mixBlendMode: "multiply" }}
-            />
+            <div className="relative w-full max-w-[320px] md:max-w-[420px] mx-auto">
+              <motion.div
+                className="absolute -top-4 -left-4 w-24 h-24 md:w-32 md:h-32 border-t-4 border-l-4 rounded-none"
+                style={{ borderColor: "#8B9D83" }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                viewport={{ once: true }}
+              />
+              <motion.div
+                className="absolute -bottom-4 -right-4 w-24 h-24 md:w-32 md:h-32 border-b-4 border-r-4 rounded-none"
+                style={{ borderColor: "#D4896B" }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.5 }}
+                viewport={{ once: true }}
+              />
+              <img
+                src={mentorPhoto}
+                alt="Founder & Mentor"
+                className="w-full object-contain brightness-105 contrast-105 relative z-10"
+                style={{ mixBlendMode: "multiply" }}
+              />
+            </div>
           </motion.div>
 
           <motion.div
