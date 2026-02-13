@@ -4,10 +4,22 @@ import { Target, Eye, Heart, Shield, Zap, Users, BookOpen, Award } from "lucide-
 import { Card, CardContent } from "@/components/ui/card";
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
 };
-const stagger = { visible: { transition: { staggerChildren: 0.1 } } };
+const fadeLeft = {
+  hidden: { opacity: 0, x: -50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const fadeRight = {
+  hidden: { opacity: 0, x: 50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const scaleUp = {
+  hidden: { opacity: 0, scale: 0.9 },
+  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const stagger = { visible: { transition: { staggerChildren: 0.12 } } };
 
 function SectionLabel({ children }: { children: string }) {
   return (
@@ -25,9 +37,16 @@ export default function About() {
 
   return (
     <div>
-      <section className="relative min-h-[50vh] flex items-center" data-testid="section-about-hero">
+      <section className="relative min-h-[50vh] flex items-center overflow-hidden" data-testid="section-about-hero">
         <div className="absolute inset-0">
-          <img src="/images/vpp-workshop.png" alt="VPP Workshop" className="w-full h-full object-cover" />
+          <motion.img
+            src="/images/vpp-workshop.png"
+            alt="VPP Workshop"
+            className="w-full h-full object-cover"
+            initial={{ scale: 1.15 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 8, ease: "easeOut" }}
+          />
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/60 to-black/40" />
         </div>
         <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32">
@@ -52,7 +71,7 @@ export default function About() {
             variants={stagger}
             className="grid grid-cols-1 md:grid-cols-2 gap-6"
           >
-            <motion.div variants={fadeUp}>
+            <motion.div variants={fadeLeft}>
               <Card className="h-full border-0" style={{ backgroundColor: "#E8EDE6" }}>
                 <CardContent className="p-8">
                   <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#8B9D83" }}>
@@ -65,7 +84,7 @@ export default function About() {
                 </CardContent>
               </Card>
             </motion.div>
-            <motion.div variants={fadeUp}>
+            <motion.div variants={fadeRight}>
               <Card className="h-full border-0" style={{ backgroundColor: "#F5E6DD" }}>
                 <CardContent className="p-8">
                   <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#D4896B" }}>
@@ -110,7 +129,7 @@ export default function About() {
               { icon: Zap, title: "Practical Learning", desc: "Real skills you can apply immediately, not just theory" },
               { icon: Users, title: "Community", desc: "A supportive network that grows and learns together" },
             ].map((v) => (
-              <motion.div key={v.title} variants={fadeUp}>
+              <motion.div key={v.title} variants={scaleUp}>
                 <Card className="h-full text-center border-0 hover-elevate" style={{ backgroundColor: "#E8EDE6" }}>
                   <CardContent className="p-6">
                     <v.icon className="w-8 h-8 mx-auto mb-4" style={{ color: "#8B9D83" }} />
@@ -150,7 +169,7 @@ export default function About() {
               { num: "50+", label: "Workshops Conducted", icon: BookOpen },
               { num: "1000+", label: "Students Trained", icon: Zap },
             ].map((s) => (
-              <motion.div key={s.label} variants={fadeUp} className="text-center p-6">
+              <motion.div key={s.label} variants={scaleUp} className="text-center p-6">
                 <s.icon className="w-8 h-8 mx-auto mb-3 text-white/60" />
                 <span className="text-3xl md:text-4xl font-bold text-white block mb-1">{s.num}</span>
                 <span className="text-white/60 text-sm">{s.label}</span>

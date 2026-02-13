@@ -7,10 +7,22 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
 };
-const stagger = { visible: { transition: { staggerChildren: 0.1 } } };
+const fadeLeft = {
+  hidden: { opacity: 0, x: -50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const fadeRight = {
+  hidden: { opacity: 0, x: 50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const scaleUp = {
+  hidden: { opacity: 0, scale: 0.9 },
+  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const stagger = { visible: { transition: { staggerChildren: 0.12 } } };
 
 function SectionLabel({ children }: { children: string }) {
   return (
@@ -120,9 +132,16 @@ export default function Programs() {
 
   return (
     <div>
-      <section className="relative min-h-[50vh] flex items-center" data-testid="section-programs-hero">
+      <section className="relative min-h-[50vh] flex items-center overflow-hidden" data-testid="section-programs-hero">
         <div className="absolute inset-0">
-          <img src="/images/eknam-children.png" alt="Financial education" className="w-full h-full object-cover" />
+          <motion.img
+            src="/images/eknam-children.png"
+            alt="Financial education"
+            className="w-full h-full object-cover"
+            initial={{ scale: 1.15 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 8, ease: "easeOut" }}
+          />
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/60 to-black/40" />
         </div>
         <div className="relative z-10 max-w-[1200px] mx-auto px-5 py-32">
@@ -162,7 +181,7 @@ export default function Programs() {
                 className="grid grid-cols-1 md:grid-cols-3 gap-6"
               >
                 {vppPrograms.map((p) => (
-                  <motion.div key={p.title} variants={fadeUp}>
+                  <motion.div key={p.title} variants={scaleUp}>
                     <ProgramCard program={p} accentColor="#8B9D83" bgColor="#E8EDE6" />
                   </motion.div>
                 ))}
@@ -177,7 +196,7 @@ export default function Programs() {
                 className="grid grid-cols-1 md:grid-cols-3 gap-6"
               >
                 {eknamPrograms.map((p) => (
-                  <motion.div key={p.title} variants={fadeUp}>
+                  <motion.div key={p.title} variants={scaleUp}>
                     <ProgramCard program={p} accentColor="#D4896B" bgColor="#F5E6DD" />
                   </motion.div>
                 ))}

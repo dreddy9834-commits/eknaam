@@ -11,6 +11,7 @@ import Contact from "@/pages/contact";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import WhatsAppButton from "@/components/whatsapp-button";
+import ScrollToTop from "@/components/scroll-to-top";
 
 function Router() {
   return (
@@ -35,6 +36,7 @@ function App() {
           </main>
           <Footer />
           <WhatsAppButton />
+          <ScrollToTop />
         </div>
         <Toaster />
       </TooltipProvider>

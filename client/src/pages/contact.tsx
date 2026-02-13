@@ -18,10 +18,22 @@ import { apiRequest } from "@/lib/queryClient";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
 };
-const stagger = { visible: { transition: { staggerChildren: 0.1 } } };
+const fadeLeft = {
+  hidden: { opacity: 0, x: -50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const fadeRight = {
+  hidden: { opacity: 0, x: 50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const scaleUp = {
+  hidden: { opacity: 0, scale: 0.9 },
+  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: [0.25, 0.4, 0.25, 1] } },
+};
+const stagger = { visible: { transition: { staggerChildren: 0.12 } } };
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -103,7 +115,7 @@ export default function Contact() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
-              variants={stagger}
+              variants={fadeLeft}
             >
               {submitted ? (
                 <motion.div variants={fadeUp}>
@@ -232,7 +244,7 @@ export default function Contact() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
-              variants={stagger}
+              variants={fadeRight}
               className="space-y-6"
             >
               <motion.div variants={fadeUp}>
@@ -278,7 +290,7 @@ export default function Contact() {
             <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl font-bold mb-8 text-center" style={{ color: "#4A5F7F" }}>
               Frequently Asked Questions
             </motion.h2>
-            <motion.div variants={fadeUp}>
+            <motion.div variants={scaleUp}>
               <Accordion type="single" collapsible className="space-y-2">
                 {faqs.map((faq, i) => (
                   <AccordionItem key={i} value={`faq-${i}`} className="border rounded-md px-4" data-testid={`faq-item-${i}`}>

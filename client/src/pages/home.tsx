@@ -28,12 +28,32 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+
+const fadeDown = {
+  hidden: { opacity: 0, y: -30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+
+const fadeLeft = {
+  hidden: { opacity: 0, x: -50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+
+const fadeRight = {
+  hidden: { opacity: 0, x: 50 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] } },
+};
+
+const scaleUp = {
+  hidden: { opacity: 0, scale: 0.9 },
+  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: [0.25, 0.4, 0.25, 1] } },
 };
 
 const stagger = {
-  visible: { transition: { staggerChildren: 0.1 } },
+  visible: { transition: { staggerChildren: 0.12 } },
 };
 
 function SectionLabel({ children }: { children: string }) {
@@ -160,8 +180,8 @@ function MissionSection() {
           variants={stagger}
           className="grid grid-cols-1 md:grid-cols-3 gap-6"
         >
-          {pillars.map((p) => (
-            <motion.div key={p.num} variants={fadeUp}>
+          {pillars.map((p, i) => (
+            <motion.div key={p.num} variants={i === 1 ? fadeUp : i === 0 ? fadeLeft : fadeRight}>
               <Card className="h-full border-0 hover-elevate" style={{ backgroundColor: "#E8EDE6" }}>
                 <CardContent className="p-8">
                   <span className="text-5xl font-bold block mb-4" style={{ color: "#8B9D83", opacity: 0.3 }}>
@@ -207,7 +227,7 @@ function TargetAudienceSection() {
           variants={stagger}
           className="grid grid-cols-1 md:grid-cols-2 gap-6"
         >
-          <motion.div variants={fadeUp}>
+          <motion.div variants={fadeLeft}>
             <Card className="h-full hover-elevate" style={{ borderColor: "#8B9D83", borderWidth: "2px" }}>
               <CardContent className="p-8">
                 <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#E8EDE6" }}>
@@ -237,7 +257,7 @@ function TargetAudienceSection() {
             </Card>
           </motion.div>
 
-          <motion.div variants={fadeUp}>
+          <motion.div variants={fadeRight}>
             <Card className="h-full hover-elevate" style={{ borderColor: "#D4896B", borderWidth: "2px" }}>
               <CardContent className="p-8">
                 <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#F5E6DD" }}>
@@ -474,7 +494,7 @@ function ProgramsPreviewSection() {
             </h3>
             <div className="space-y-4">
               {vppPrograms.map((p) => (
-                <motion.div key={p.title} variants={fadeUp}>
+                <motion.div key={p.title} variants={fadeLeft}>
                   <Card className="hover-elevate">
                     <CardContent className="p-6 flex items-start gap-4">
                       <div className="w-10 h-10 rounded-md flex items-center justify-center shrink-0" style={{ backgroundColor: "#E8EDE6" }}>
@@ -502,7 +522,7 @@ function ProgramsPreviewSection() {
             </h3>
             <div className="space-y-4">
               {eknamPrograms.map((p) => (
-                <motion.div key={p.title} variants={fadeUp}>
+                <motion.div key={p.title} variants={fadeRight}>
                   <Card className="hover-elevate">
                     <CardContent className="p-6 flex items-start gap-4">
                       <div className="w-10 h-10 rounded-md flex items-center justify-center shrink-0" style={{ backgroundColor: "#F5E6DD" }}>
@@ -541,7 +561,7 @@ function MentorSection() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            variants={fadeUp}
+            variants={fadeLeft}
             className="flex justify-center items-center"
           >
             <div className="relative w-full max-w-[320px] md:max-w-[420px] mx-auto">
@@ -654,7 +674,7 @@ function ProcessSection() {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
         >
           {steps.map((step, i) => (
-            <motion.div key={step.num} variants={fadeUp} className="relative">
+            <motion.div key={step.num} variants={scaleUp} className="relative">
               {i < steps.length - 1 && (
                 <div className="hidden lg:block absolute top-12 right-0 w-full h-px border-t-2 border-dashed" style={{ borderColor: "#8B9D83", opacity: 0.3, transform: "translateX(50%)" }} />
               )}
@@ -711,8 +731,8 @@ function TestimonialsSection() {
           variants={stagger}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {testimonials.map((t) => (
-            <motion.div key={t.quote} variants={fadeUp}>
+          {testimonials.map((t, i) => (
+            <motion.div key={t.quote} variants={i % 2 === 0 ? fadeLeft : fadeRight}>
               <Card className="h-full hover-elevate border-0 bg-white dark:bg-card">
                 <CardContent className="p-6">
                   <span className="text-4xl font-bold leading-none block mb-3" style={{ color: "#8B9D83", opacity: 0.25 }}>"</span>
