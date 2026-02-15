@@ -55,7 +55,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-sm uppercase tracking-wider mb-4 text-white/90">Programs</h3>
             <nav className="flex flex-col gap-2">
-              {["VPP for Adults", "EKNAM for Children", "Workshops", "Coaching"].map((item) => (
+              {["VPP for Adults", "EKNAAM for Children", "Workshops", "Coaching"].map((item) => (
                 <Link key={item} href="/programs">
                   <span className="text-white/60 text-sm cursor-pointer transition-colors" data-testid={`link-footer-${item.toLowerCase().replace(/\s/g, "-")}`}>
                     {item}

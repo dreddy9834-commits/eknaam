@@ -1,0 +1,151 @@
+Great — I’ll clean this up and write it as a **clear implementation checklist** you can directly follow (or give to developer).
+I’ll also correct Marathi spellings where needed.
+
+---
+
+# 🔧 WEBSITE TEXT & CONTENT CORRECTIONS (FINAL LIST)
+
+---
+
+## 1️⃣ Main Hero Line
+
+Change:
+
+**तुमच्या कुटुंबाचा आर्थिक भविष्य बदला**
+
+To:
+
+👉 **तुमच्या कुटुंबाचे आर्थिक आणि मानसिक भविष्य बदला**
+
+---
+
+## 2️⃣ Brand Name Correction
+
+Replace everywhere:
+
+**eknam → eknaam**
+
+(Important: keep spelling consistent in logo, buttons, headings, URLs, forms)
+
+---
+
+## 3️⃣ Reflection Question (Correct Marathi + natural tone)
+
+Current idea:
+
+> tumhi kamvat ahat? Pan yashacha khara artha koni samjvun sangitla ahe ka
+
+Correct Marathi:
+
+👉 **तुम्ही कमावता आहात… पण यशाचा खरा अर्थ कोणी समजावून सांगितला आहे का?**
+
+---
+
+## 4️⃣ Uddesh Section Heading
+
+Change heading from:
+
+**Beyond Motivation**
+
+To:
+
+👉 **Financial Growth and Mind Stability**
+
+---
+
+## 5️⃣ VPP Section Updates
+
+### Remove:
+
+* Age mention (delete age completely)
+
+### Add points:
+
+1. Businessmen & entrepreneurs
+2. Parenting awareness
+3. Financial clarity
+4. Business beginners & strugglers
+
+---
+
+### Under VPP title add sublabel:
+
+👉 **व्यावसायिक प्रशिक्षण प्रबोधिनी**
+
+---
+
+## 6️⃣ Eknaam Section Updates
+
+### Replace
+
+Financial education →
+👉 **Financial literacy from early age**
+
+---
+
+### Add points
+
+* **Brain Tourism** (bold)
+* Industrial / commercial visits
+* Spiritual development
+* Confidence building
+* Communication skills
+
+---
+
+### Under Eknaam title add:
+
+👉 **Eknaam Child Training Institute**
+
+---
+
+## 7️⃣ Button Text Correction
+
+Change:
+
+**Team shi bola**
+To:
+
+👉 **Team sobat bola**
+(टीमसोबत बोला — correct spelling)
+
+---
+
+## 8️⃣ Section Title Change
+
+Change:
+
+**Our Programs and Services**
+
+To:
+
+👉 **Our Training Modules**
+
+---
+
+## 9️⃣ Tagline Correction
+
+Change:
+
+**Two programs, one mission**
+
+To:
+
+👉 **Two Programs — One Mission**
+
+---
+
+# 🧾 Summary of Key Language Fixes
+
+| Old                 | New                               |
+| ------------------- | --------------------------------- |
+| kutumbacha          | kutumbache                        |
+| eknam               | eknaam                            |
+| shi                 | sobat                             |
+| financial education | financial literacy                |
+| programs & services | training modules                  |
+| beyond motivation   | financial growth & mind stability |
+
+---
+
+If you want, next I can also do a **quick linguistic polish pass** so all Marathi on site sounds same tone (right now it may sound written by multiple people).

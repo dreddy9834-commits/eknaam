@@ -59,7 +59,7 @@ const vppPrograms = [
   },
 ];
 
-const eknamPrograms = [
+const eknaamPrograms = [
   {
     title: "Children's Money Bootcamp",
     audience: "Children aged 8-12",
@@ -127,7 +127,7 @@ function ProgramCard({ program, accentColor, bgColor }: { program: typeof vppPro
 export default function Programs() {
   useSEO({
     title: "Programs | VPP Group - Financial Education",
-    description: "Explore VPP programs for adults and EKNAM programs for children. Monthly sessions, individual coaching, workshops, and children's bootcamps.",
+    description: "Explore VPP programs for adults and EKNAAM programs for children. Monthly sessions, individual coaching, workshops, and children's bootcamps.",
   });
 
   return (
@@ -166,9 +166,9 @@ export default function Programs() {
                   <Briefcase className="w-4 h-4" />
                   VPP (Adults)
                 </TabsTrigger>
-                <TabsTrigger value="eknam" data-testid="tab-eknam" className="gap-2 px-6">
+                <TabsTrigger value="eknaam" data-testid="tab-eknaam" className="gap-2 px-6">
                   <GraduationCap className="w-4 h-4" />
-                  EKNAM (Children)
+                  EKNAAM (Children)
                 </TabsTrigger>
               </TabsList>
             </div>
@@ -188,14 +188,14 @@ export default function Programs() {
               </motion.div>
             </TabsContent>
 
-            <TabsContent value="eknam">
+            <TabsContent value="eknaam">
               <motion.div
                 initial="hidden"
                 animate="visible"
                 variants={stagger}
                 className="grid grid-cols-1 md:grid-cols-3 gap-6"
               >
-                {eknamPrograms.map((p) => (
+                {eknaamPrograms.map((p) => (
                   <motion.div key={p.title} variants={scaleUp}>
                     <ProgramCard program={p} accentColor="#D4896B" bgColor="#F5E6DD" />
                   </motion.div>

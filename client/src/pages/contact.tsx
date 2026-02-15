@@ -39,7 +39,7 @@ const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
   phone: z.string().min(10, "Please enter a valid phone number"),
   email: z.string().email("Please enter a valid email").optional().or(z.literal("")),
-  interest: z.enum(["VPP", "EKNAM", "Both"], { required_error: "Please select an option" }),
+  interest: z.enum(["VPP", "EKNAAM", "Both"], { required_error: "Please select an option" }),
   message: z.string().optional().or(z.literal("")),
 });
 
@@ -47,9 +47,9 @@ type ContactForm = z.infer<typeof contactSchema>;
 
 const faqs = [
   { q: "VPP programs किती कालावधीचे आहेत?", a: "VPP programs monthly sessions पासून ते intensive workshops पर्यंत विविध formats मध्ये उपलब्ध आहेत. तुमच्या गरजेनुसार योग्य program निवडता येतो." },
-  { q: "EKNAM program कोणत्या वयोगटासाठी आहे?", a: "EKNAM programs 8-16 वयोगटातील मुलांसाठी designed आहेत. Age-appropriate modules through interactive activities." },
+  { q: "EKNAAM program कोणत्या वयोगटासाठी आहे?", a: "EKNAAM programs 8-16 वयोगटातील मुलांसाठी designed आहेत. Age-appropriate modules through interactive activities." },
   { q: "Fees structure काय आहे?", a: "Programs ची fees program type आणि duration वर अवलंबून असते. कृपया WhatsApp वर संपर्क करा तपशीलांसाठी." },
-  { q: "Online sessions available आहेत का?", a: "हो, काही VPP programs online format मध्ये उपलब्ध आहेत. EKNAM programs सध्या in-person आहेत." },
+  { q: "Online sessions available आहेत का?", a: "हो, काही VPP programs online format मध्ये उपलब्ध आहेत. EKNAAM programs सध्या in-person आहेत." },
   { q: "Trial session available आहे का?", a: "हो, आम्ही introductory sessions offer करतो जेणेकरून तुम्ही program experience करू शकता." },
 ];
 
@@ -186,12 +186,12 @@ export default function Contact() {
                           <Label className="text-sm font-medium mb-2.5 block">Interested In *</Label>
                           <RadioGroup
                             value={form.watch("interest")}
-                            onValueChange={(val) => form.setValue("interest", val as "VPP" | "EKNAM" | "Both")}
+                            onValueChange={(val) => form.setValue("interest", val as "VPP" | "EKNAAM" | "Both")}
                             className="flex flex-wrap gap-4"
                           >
                             {[
                               { value: "VPP", label: "VPP (Adults)" },
-                              { value: "EKNAM", label: "EKNAM (Children)" },
+                              { value: "EKNAAM", label: "EKNAAM (Children)" },
                               { value: "Both", label: "Both Programs" },
                             ].map((opt) => (
                               <div key={opt.value} className="flex items-center gap-2">

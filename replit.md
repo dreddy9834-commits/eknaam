@@ -1,7 +1,7 @@
 # VPP Group Website
 
 ## Overview
-VPP Group official website - a trust-driven, financially aspirational platform that serves both VPP (adults financial education) and EKNAM (children financial education) programs. The site features a warm sage green/terracotta/cream color palette with Marathi + English content.
+VPP Group official website - a trust-driven, financially aspirational platform that serves both VPP (adults financial education) and EKNAAM (children financial education) programs. The site features a warm sage green/terracotta/cream color palette with Marathi + English content.
 
 ## Recent Changes
 - Initial MVP build with homepage, about, programs, and contact pages
@@ -17,7 +17,7 @@ VPP Group official website - a trust-driven, financially aspirational platform t
 ## Pages
 - `/` - Homepage with hero, mission, audience, comparison, programs, mentor, process, testimonials sections
 - `/about` - About page with mission, vision, values, impact numbers
-- `/programs` - Programs page with VPP/EKNAM tabbed interface
+- `/programs` - Programs page with VPP/EKNAAM tabbed interface
 - `/contact` - Contact form + FAQ section
 
 ## Key Files

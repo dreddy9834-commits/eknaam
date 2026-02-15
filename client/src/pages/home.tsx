@@ -92,13 +92,13 @@ function HeroSection() {
               className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-bold text-white leading-tight mb-5"
               style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
             >
-              तुमच्या कुटुंबाचा आर्थिक भविष्य बदला
+              तुमच्या कुटुंबाचे आर्थिक आणि मानसिक भविष्य बदला
             </motion.h1>
             <motion.p
               variants={fadeUp}
               className="text-white/80 text-lg md:text-xl mb-8 leading-relaxed max-w-xl"
             >
-              VPP आणि EKNAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण जे तुमच्या कुटुंबाला आर्थिक स्वातंत्र्य देईल.
+              VPP आणि EKNAAM — मोठ्यांपासून लहानांपर्यंत, पैशाचे शिक्षण जे तुमच्या कुटुंबाला आर्थिक स्वातंत्र्य देईल.
             </motion.p>
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3">
               <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
@@ -134,14 +134,14 @@ function HeroSection() {
             className="text-lg sm:text-xl md:text-2xl font-semibold text-white leading-relaxed mb-1"
             style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
           >
-            तुम्ही रोज पैसे कमावता
+            तुम्ही कमावता आहात…
           </motion.p>
           <motion.p
             variants={fadeUp}
             className="text-sm sm:text-base md:text-lg text-white/75 leading-relaxed mb-5"
             style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
           >
-            पण पैशांचा अर्थ समजावून कोणी सांगितलं आहे का?
+            पण यशाचा खरा अर्थ कोणी समजावून सांगितला आहे का?
           </motion.p>
           <motion.div variants={fadeUp}>
             <a href="#mission">
@@ -200,7 +200,7 @@ function MissionSection() {
             className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4"
             style={{ color: "#4A5F7F" }}
           >
-            Beyond Motivation — Financial Conditioning
+            Financial Growth & Mind Stability
           </motion.h2>
           <motion.p variants={fadeUp} className="text-muted-foreground leading-relaxed">
             We don't just inspire — we equip. Our programs build real financial skills, practical business knowledge, and value-based thinking that lasts a lifetime.
@@ -250,7 +250,7 @@ function TargetAudienceSection() {
             <SectionLabel>कोणासाठी?</SectionLabel>
           </motion.div>
           <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
-            Two Programs, One Mission
+            Two Programs — One Mission
           </motion.h2>
         </motion.div>
 
@@ -267,14 +267,15 @@ function TargetAudienceSection() {
                 <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#E8EDE6" }}>
                   <Briefcase className="w-6 h-6" style={{ color: "#8B9D83" }} />
                 </div>
-                <h3 className="text-xl font-semibold mb-1" style={{ color: "#4A5F7F" }}>VPP — Adults</h3>
-                <p className="text-sm text-muted-foreground mb-5">Ages 22-55 | Practical Business Training</p>
+                <h3 className="text-xl font-semibold mb-0.5" style={{ color: "#4A5F7F" }}>VPP — Adults</h3>
+                <p className="text-xs font-medium mb-1" style={{ color: "#8B9D83" }}>व्यावसायिक प्रशिक्षण प्रबोधिनी</p>
+                <p className="text-sm text-muted-foreground mb-5">Practical Business Training</p>
                 <ul className="space-y-3">
                   {[
-                    "Working professionals seeking growth",
-                    "Housewives seeking income independence",
-                    "Business beginners & entrepreneurs",
-                    "Parents planning their family's future",
+                    "Businessmen & entrepreneurs",
+                    "Parenting awareness",
+                    "Financial clarity",
+                    "Business beginners & strugglers",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-sm">
                       <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: "#8B9D83" }} />
@@ -297,14 +298,16 @@ function TargetAudienceSection() {
                 <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#F5E6DD" }}>
                   <GraduationCap className="w-6 h-6" style={{ color: "#D4896B" }} />
                 </div>
-                <h3 className="text-xl font-semibold mb-1" style={{ color: "#4A5F7F" }}>EKNAM — Children</h3>
-                <p className="text-sm text-muted-foreground mb-5">Ages 8-16 | Interactive Money Education</p>
+                <h3 className="text-xl font-semibold mb-0.5" style={{ color: "#4A5F7F" }}>EKNAAM — Children</h3>
+                <p className="text-xs font-medium mb-1" style={{ color: "#D4896B" }}>Eknaam Child Training Institute</p>
+                <p className="text-sm text-muted-foreground mb-5">Financial Literacy from Early Age</p>
                 <ul className="space-y-3">
                   {[
-                    "Early financial education & awareness",
-                    "Leadership & decision-making skills",
-                    "Confidence building through practice",
-                    "Practical money knowledge for life",
+                    "Brain Tourism",
+                    "Industrial & commercial visits",
+                    "Spiritual development",
+                    "Confidence building",
+                    "Communication skills",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-sm">
                       <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: "#D4896B" }} />
@@ -313,7 +316,7 @@ function TargetAudienceSection() {
                   ))}
                 </ul>
                 <Link href="/programs">
-                  <Button variant="ghost" data-testid="button-learn-eknam" className="mt-6 gap-2" style={{ color: "#D4896B" }}>
+                  <Button variant="ghost" data-testid="button-learn-eknaam" className="mt-6 gap-2" style={{ color: "#D4896B" }}>
                     Learn More <ArrowRight className="w-4 h-4" />
                   </Button>
                 </Link>
@@ -328,11 +331,11 @@ function TargetAudienceSection() {
 
 function ComparisonSection() {
   const rows = [
-    { aspect: "Focus", vpp: "Income growth & business skills", eknam: "Money foundation & mindset", vppIcon: Briefcase, eknamIcon: BookOpen },
-    { aspect: "Age Group", vpp: "22-55 years", eknam: "8-16 years", vppIcon: Users, eknamIcon: GraduationCap },
-    { aspect: "Outcome", vpp: "Multiple income streams", eknam: "Financial confidence", vppIcon: Coins, eknamIcon: Star },
-    { aspect: "Method", vpp: "Practical business training", eknam: "Interactive learning", vppIcon: Building2, eknamIcon: Lightbulb },
-    { aspect: "Duration", vpp: "Monthly sessions", eknam: "Age-appropriate modules", vppIcon: Trophy, eknamIcon: BookOpen },
+    { aspect: "Focus", vpp: "Income growth & business skills", eknaam: "Money foundation & mindset", vppIcon: Briefcase, eknaamIcon: BookOpen },
+    { aspect: "Age Group", vpp: "22-55 years", eknaam: "8-16 years", vppIcon: Users, eknaamIcon: GraduationCap },
+    { aspect: "Outcome", vpp: "Multiple income streams", eknaam: "Financial confidence", vppIcon: Coins, eknaamIcon: Star },
+    { aspect: "Method", vpp: "Practical business training", eknaam: "Interactive learning", vppIcon: Building2, eknaamIcon: Lightbulb },
+    { aspect: "Duration", vpp: "Monthly sessions", eknaam: "Age-appropriate modules", vppIcon: Trophy, eknaamIcon: BookOpen },
   ];
 
   return (
@@ -345,7 +348,7 @@ function ComparisonSection() {
           variants={stagger}
           className="text-center mb-14"
         >
-          <motion.div variants={fadeUp}><SectionLabel>VPP × EKNAM</SectionLabel></motion.div>
+          <motion.div variants={fadeUp}><SectionLabel>VPP × EKNAAM</SectionLabel></motion.div>
           <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
             Compare Our Programs
           </motion.h2>
@@ -362,7 +365,7 @@ function ComparisonSection() {
               <div className="grid grid-cols-3 text-white text-sm font-semibold" style={{ backgroundColor: "#4A5F7F" }}>
                 <div className="p-4">Aspect</div>
                 <div className="p-4 border-l border-white/20">VPP (Adults)</div>
-                <div className="p-4 border-l border-white/20">EKNAM (Children)</div>
+                <div className="p-4 border-l border-white/20">EKNAAM (Children)</div>
               </div>
               {rows.map((row, i) => (
                 <motion.div
@@ -377,8 +380,8 @@ function ComparisonSection() {
                     <span className="text-muted-foreground">{row.vpp}</span>
                   </div>
                   <div className="p-4 border-l border-border flex items-center gap-2">
-                    <row.eknamIcon className="w-4 h-4 shrink-0" style={{ color: "#D4896B" }} />
-                    <span className="text-muted-foreground">{row.eknam}</span>
+                    <row.eknaamIcon className="w-4 h-4 shrink-0" style={{ color: "#D4896B" }} />
+                    <span className="text-muted-foreground">{row.eknaam}</span>
                   </div>
                 </motion.div>
               ))}
@@ -397,8 +400,8 @@ function ComparisonSection() {
                         <p className="text-sm text-muted-foreground">{row.vpp}</p>
                       </div>
                       <div>
-                        <p className="text-xs font-medium mb-1" style={{ color: "#D4896B" }}>EKNAM</p>
-                        <p className="text-sm text-muted-foreground">{row.eknam}</p>
+                        <p className="text-xs font-medium mb-1" style={{ color: "#D4896B" }}>EKNAAM</p>
+                        <p className="text-sm text-muted-foreground">{row.eknaam}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -421,7 +424,7 @@ function ComparisonSection() {
           <motion.div variants={fadeUp} className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {[
               { title: "VPP", sub: "I'm an adult seeking growth", icon: Briefcase, color: "#8B9D83", bgColor: "#E8EDE6" },
-              { title: "EKNAM", sub: "I want my child to learn", icon: GraduationCap, color: "#D4896B", bgColor: "#F5E6DD" },
+              { title: "EKNAAM", sub: "I want my child to learn", icon: GraduationCap, color: "#D4896B", bgColor: "#F5E6DD" },
               { title: "Both", sub: "Family transformation", icon: Users, color: "#4A5F7F", bgColor: "#E5EAF0" },
             ].map((opt) => (
               <Link key={opt.title} href="/contact">
@@ -460,7 +463,7 @@ function ContactCTASection() {
             तयार आहात का तुमचा आर्थिक प्रवास सुरू करायला?
           </motion.h2>
           <motion.p variants={fadeUp} className="text-white/80 mb-8 max-w-xl mx-auto">
-            आमच्या टीमशी बोला आणि तुमच्या गरजेनुसार योग्य कार्यक्रम निवडा
+            आमच्या टीमसोबत बोला आणि तुमच्या गरजेनुसार योग्य कार्यक्रम निवडा
           </motion.p>
           <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
@@ -494,7 +497,7 @@ function ProgramsPreviewSection() {
     { title: "Individual Coaching", desc: "Personalized one-on-one mentorship tailored to your specific business goals and financial situation.", icon: Briefcase },
     { title: "Business Foundation Workshop", desc: "Intensive workshops covering business fundamentals, marketing, and implementation strategies.", icon: Building2 },
   ];
-  const eknamPrograms = [
+  const eknaamPrograms = [
     { title: "Children's Money Bootcamp", desc: "Age-appropriate modules teaching saving, spending, and earning through interactive activities.", icon: BookOpen },
     { title: "Leadership Development", desc: "Build confidence, decision-making skills, and entrepreneurial thinking from an early age.", icon: Star },
     { title: "Practical Finance Workshop", desc: "Real-world scenarios and hands-on learning that makes money concepts fun and memorable.", icon: Lightbulb },
@@ -512,7 +515,7 @@ function ProgramsPreviewSection() {
         >
           <motion.div variants={fadeUp}><SectionLabel>कार्यक्रम</SectionLabel></motion.div>
           <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#4A5F7F" }}>
-            Programs & Services
+            Our Training Modules
           </motion.h2>
         </motion.div>
 
@@ -552,10 +555,10 @@ function ProgramsPreviewSection() {
             variants={stagger}
           >
             <h3 className="text-lg font-semibold mb-5 flex items-center gap-2" style={{ color: "#D4896B" }}>
-              <GraduationCap className="w-5 h-5" /> EKNAM Programs
+              <GraduationCap className="w-5 h-5" /> EKNAAM Programs
             </h3>
             <div className="space-y-4">
-              {eknamPrograms.map((p) => (
+              {eknaamPrograms.map((p) => (
                 <motion.div key={p.title} variants={fadeRight}>
                   <Card className="hover-elevate">
                     <CardContent className="p-6 flex items-start gap-4">
@@ -824,7 +827,7 @@ function FinalCTASection() {
 export default function Home() {
   useSEO({
     title: "VPP Group | Financial Education for Families",
-    description: "Transform your family's financial future with VPP (adults) and EKNAM (children) programs. Practical financial education from foundation to freedom.",
+    description: "Transform your family's financial future with VPP (adults) and EKNAAM (children) programs. Practical financial education from foundation to freedom.",
   });
 
   return (
