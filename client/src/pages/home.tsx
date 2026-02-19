@@ -134,7 +134,7 @@ function HeroSection() {
             className="text-lg sm:text-xl md:text-2xl font-semibold text-white leading-relaxed mb-1"
             style={{ fontFamily: "'Mukta', 'Poppins', sans-serif" }}
           >
-            तुम्ही कमावता आहात…
+            तुम्ही कमावते आहात…
           </motion.p>
           <motion.p
             variants={fadeUp}
@@ -267,7 +267,7 @@ function TargetAudienceSection() {
                 <div className="w-12 h-12 rounded-md flex items-center justify-center mb-5" style={{ backgroundColor: "#E8EDE6" }}>
                   <Briefcase className="w-6 h-6" style={{ color: "#8B9D83" }} />
                 </div>
-                <h3 className="text-xl font-semibold mb-0.5" style={{ color: "#4A5F7F" }}>VPP — Adults</h3>
+                <h3 className="text-xl font-semibold mb-0.5" style={{ color: "#4A5F7F" }}>VPP</h3>
                 <p className="text-xs font-medium mb-1" style={{ color: "#8B9D83" }}>व्यावसायिक प्रशिक्षण प्रबोधिनी</p>
                 <p className="text-sm text-muted-foreground mb-5">Practical Business Training</p>
                 <ul className="space-y-3">
