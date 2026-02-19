@@ -332,7 +332,7 @@ function TargetAudienceSection() {
 function ComparisonSection() {
   const rows = [
     { aspect: "Focus", vpp: "Income growth & business skills", eknaam: "Money foundation & mindset", vppIcon: Briefcase, eknaamIcon: BookOpen },
-    { aspect: "Age Group", vpp: "22-55 years", eknaam: "8-16 years", vppIcon: Users, eknaamIcon: GraduationCap },
+    { aspect: "Age Group", vpp: "No limited age", eknaam: "3-18 years", vppIcon: Users, eknaamIcon: GraduationCap },
     { aspect: "Outcome", vpp: "Multiple income streams", eknaam: "Financial confidence", vppIcon: Coins, eknaamIcon: Star },
     { aspect: "Method", vpp: "Practical business training", eknaam: "Interactive learning", vppIcon: Building2, eknaamIcon: Lightbulb },
     { aspect: "Duration", vpp: "Monthly sessions", eknaam: "Age-appropriate modules", vppIcon: Trophy, eknaamIcon: BookOpen },
@@ -364,7 +364,7 @@ function ComparisonSection() {
             <div className="rounded-md overflow-hidden border border-border">
               <div className="grid grid-cols-3 text-white text-sm font-semibold" style={{ backgroundColor: "#4A5F7F" }}>
                 <div className="p-4">Aspect</div>
-                <div className="p-4 border-l border-white/20">VPP (Adults)</div>
+                <div className="p-4 border-l border-white/20">VPP</div>
                 <div className="p-4 border-l border-white/20">EKNAAM (Children)</div>
               </div>
               {rows.map((row, i) => (
