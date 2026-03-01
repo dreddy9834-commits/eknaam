@@ -8,6 +8,11 @@ import eknaamImg2 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.13_PM_(1)_1772
 import eknaamImg3 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.13_PM_1772381162739.jpeg";
 import eknaamImg4 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.14_PM_1772381162740.jpeg";
 import eknaamImg5 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.15_PM_1772381162740.jpeg";
+import vppImg1 from "@assets/WhatsApp_Image_2026-03-01_at_9.39.05_PM_(1)_1772381432750.jpeg";
+import vppImg2 from "@assets/WhatsApp_Image_2026-03-01_at_9.39.05_PM_(2)_1772381432751.jpeg";
+import vppImg3 from "@assets/WhatsApp_Image_2026-03-01_at_9.39.05_PM_(3)_1772381432751.jpeg";
+import vppImg4 from "@assets/WhatsApp_Image_2026-03-01_at_9.39.05_PM_1772381432751.jpeg";
+import vppImg5 from "@assets/WhatsApp_Image_2026-03-01_at_9.39.06_PM_1772381432751.jpeg";
 import {
   ArrowRight,
   Briefcase,
@@ -31,7 +36,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Camera,
-  ImageIcon,
 } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
@@ -735,9 +739,11 @@ function VppGallerySection() {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const images = [
-    { src: eknaamImg5, alt: "VPP program event - team photo" },
-    { src: eknaamImg3, alt: "VPP program participants" },
-    { src: eknaamImg2, alt: "VPP program group session" },
+    { src: vppImg1, alt: "VPP business training - large group session" },
+    { src: vppImg2, alt: "VPP program participants at seminar" },
+    { src: vppImg3, alt: "VPP training session - audience engaged" },
+    { src: vppImg4, alt: "VPP program team photo" },
+    { src: vppImg5, alt: "VPP business training - workshop in progress" },
   ];
 
   return (
@@ -759,22 +765,22 @@ function VppGallerySection() {
           </motion.p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-5">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
           {images.map((img, i) => (
             <motion.div
               key={i}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.1 }}
-              variants={scaleUp}
-              className="relative group cursor-pointer overflow-hidden rounded-xl"
+              variants={i % 2 === 0 ? fadeLeft : fadeRight}
+              className={`relative group cursor-pointer overflow-hidden rounded-xl ${i === 0 ? "col-span-2 md:col-span-2 row-span-2" : ""}`}
               onClick={() => setLightboxIndex(i)}
               data-testid={`img-vpp-gallery-${i}`}
             >
               <img
                 src={img.src}
                 alt={img.alt}
-                className="w-full h-[220px] sm:h-[260px] md:h-[300px] object-cover transition-transform duration-500 group-hover:scale-105"
+                className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${i === 0 ? "h-[300px] sm:h-[400px] md:h-full" : "h-[180px] sm:h-[220px] md:h-[250px]"}`}
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
@@ -783,19 +789,6 @@ function VppGallerySection() {
             </motion.div>
           ))}
         </div>
-
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          variants={fadeUp}
-          className="text-center mt-8"
-        >
-          <div className="inline-flex items-center gap-2 text-sm text-muted-foreground" style={{ color: "#8B9D83" }}>
-            <ImageIcon className="w-4 h-4" />
-            More photos coming soon
-          </div>
-        </motion.div>
       </div>
 
       {lightboxIndex !== null && (
