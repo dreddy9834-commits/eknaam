@@ -1,7 +1,13 @@
+import { useState } from "react";
 import { Link } from "wouter";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { useSEO } from "@/lib/seo";
 import mentorPhoto from "@assets/image_1770963926658.png";
+import eknaamImg1 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.12_PM_1772381162737.jpeg";
+import eknaamImg2 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.13_PM_(1)_1772381162739.jpeg";
+import eknaamImg3 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.13_PM_1772381162739.jpeg";
+import eknaamImg4 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.14_PM_1772381162740.jpeg";
+import eknaamImg5 from "@assets/WhatsApp_Image_2026-03-01_at_9.33.15_PM_1772381162740.jpeg";
 import {
   ArrowRight,
   Briefcase,
@@ -21,6 +27,11 @@ import {
   Phone,
   Mail,
   Check,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Camera,
+  ImageIcon,
 } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
@@ -589,6 +600,217 @@ function ProgramsPreviewSection() {
   );
 }
 
+function GalleryLightbox({ images, activeIndex, onClose, onPrev, onNext }: {
+  images: { src: string; alt: string }[];
+  activeIndex: number;
+  onClose: () => void;
+  onPrev: () => void;
+  onNext: () => void;
+}) {
+  return (
+    <AnimatePresence>
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        className="fixed inset-0 z-50 flex items-center justify-center bg-black/90"
+        onClick={onClose}
+        data-testid="gallery-lightbox"
+      >
+        <button
+          onClick={(e) => { e.stopPropagation(); onClose(); }}
+          className="absolute top-4 right-4 text-white/80 hover:text-white z-50 p-2"
+          data-testid="button-lightbox-close"
+        >
+          <X className="w-7 h-7" />
+        </button>
+
+        <button
+          onClick={(e) => { e.stopPropagation(); onPrev(); }}
+          className="absolute left-2 md:left-6 text-white/70 hover:text-white z-50 p-2"
+          data-testid="button-lightbox-prev"
+        >
+          <ChevronLeft className="w-8 h-8" />
+        </button>
+
+        <button
+          onClick={(e) => { e.stopPropagation(); onNext(); }}
+          className="absolute right-2 md:right-6 text-white/70 hover:text-white z-50 p-2"
+          data-testid="button-lightbox-next"
+        >
+          <ChevronRight className="w-8 h-8" />
+        </button>
+
+        <motion.img
+          key={activeIndex}
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0, scale: 0.9 }}
+          transition={{ duration: 0.3 }}
+          src={images[activeIndex].src}
+          alt={images[activeIndex].alt}
+          className="max-w-[92vw] max-h-[88vh] object-contain rounded-lg"
+          onClick={(e) => e.stopPropagation()}
+          data-testid={`img-lightbox-${activeIndex}`}
+        />
+
+        <div className="absolute bottom-4 text-white/60 text-sm">
+          {activeIndex + 1} / {images.length}
+        </div>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
+function EknaamGallerySection() {
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  const images = [
+    { src: eknaamImg1, alt: "EKNAAM program group photo - children and parents together" },
+    { src: eknaamImg2, alt: "EKNAAM program participants showing enthusiasm" },
+    { src: eknaamImg3, alt: "EKNAAM program team photo" },
+    { src: eknaamImg4, alt: "EKNAAM program event group photo" },
+    { src: eknaamImg5, alt: "EKNAAM program indoor event" },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" style={{ backgroundColor: "#FDF5F0" }} data-testid="section-eknaam-gallery">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>गॅलरी</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#D4896B" }}>
+            EKNAAM Gallery
+          </motion.h2>
+          <motion.p variants={fadeUp} className="text-muted-foreground mt-3 max-w-xl mx-auto">
+            Moments from our children's financial education programs
+          </motion.p>
+        </motion.div>
+
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
+          {images.map((img, i) => (
+            <motion.div
+              key={i}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.1 }}
+              variants={i % 2 === 0 ? fadeLeft : fadeRight}
+              className={`relative group cursor-pointer overflow-hidden rounded-xl ${i === 0 ? "col-span-2 md:col-span-2 row-span-2" : ""}`}
+              onClick={() => setLightboxIndex(i)}
+              data-testid={`img-eknaam-gallery-${i}`}
+            >
+              <img
+                src={img.src}
+                alt={img.alt}
+                className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${i === 0 ? "h-[300px] sm:h-[400px] md:h-full" : "h-[180px] sm:h-[220px] md:h-[250px]"}`}
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
+                <Camera className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+
+      {lightboxIndex !== null && (
+        <GalleryLightbox
+          images={images}
+          activeIndex={lightboxIndex}
+          onClose={() => setLightboxIndex(null)}
+          onPrev={() => setLightboxIndex((lightboxIndex - 1 + images.length) % images.length)}
+          onNext={() => setLightboxIndex((lightboxIndex + 1) % images.length)}
+        />
+      )}
+    </section>
+  );
+}
+
+function VppGallerySection() {
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  const images = [
+    { src: eknaamImg5, alt: "VPP program event - team photo" },
+    { src: eknaamImg3, alt: "VPP program participants" },
+    { src: eknaamImg2, alt: "VPP program group session" },
+  ];
+
+  return (
+    <section className="py-16 md:py-24" style={{ backgroundColor: "#F0F4EE" }} data-testid="section-vpp-gallery">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={stagger}
+          className="text-center mb-14"
+        >
+          <motion.div variants={fadeUp}><SectionLabel>गॅलरी</SectionLabel></motion.div>
+          <motion.h2 variants={fadeUp} className="text-2xl sm:text-3xl md:text-4xl font-bold" style={{ color: "#8B9D83" }}>
+            VPP Gallery
+          </motion.h2>
+          <motion.p variants={fadeUp} className="text-muted-foreground mt-3 max-w-xl mx-auto">
+            Highlights from our business training programs
+          </motion.p>
+        </motion.div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-5">
+          {images.map((img, i) => (
+            <motion.div
+              key={i}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.1 }}
+              variants={scaleUp}
+              className="relative group cursor-pointer overflow-hidden rounded-xl"
+              onClick={() => setLightboxIndex(i)}
+              data-testid={`img-vpp-gallery-${i}`}
+            >
+              <img
+                src={img.src}
+                alt={img.alt}
+                className="w-full h-[220px] sm:h-[260px] md:h-[300px] object-cover transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
+                <Camera className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={fadeUp}
+          className="text-center mt-8"
+        >
+          <div className="inline-flex items-center gap-2 text-sm text-muted-foreground" style={{ color: "#8B9D83" }}>
+            <ImageIcon className="w-4 h-4" />
+            More photos coming soon
+          </div>
+        </motion.div>
+      </div>
+
+      {lightboxIndex !== null && (
+        <GalleryLightbox
+          images={images}
+          activeIndex={lightboxIndex}
+          onClose={() => setLightboxIndex(null)}
+          onPrev={() => setLightboxIndex((lightboxIndex - 1 + images.length) % images.length)}
+          onNext={() => setLightboxIndex((lightboxIndex + 1) % images.length)}
+        />
+      )}
+    </section>
+  );
+}
+
 function MentorSection() {
   return (
     <section className="py-16 md:py-24" style={{ backgroundColor: "#F5F1EB" }} data-testid="section-mentor">
@@ -838,6 +1060,8 @@ export default function Home() {
       <ComparisonSection />
       <ContactCTASection />
       <ProgramsPreviewSection />
+      <EknaamGallerySection />
+      <VppGallerySection />
       <MentorSection />
       <ProcessSection />
       <TestimonialsSection />
